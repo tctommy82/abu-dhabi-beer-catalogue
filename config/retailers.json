@@ -1,0 +1,146 @@
+{
+  "_comment": "Retailer registry seeded from public retailer pages. Product arrays remain empty until product URLs and selectors are validated. Null delivery fees are intentionally not treated as free.",
+  "delivery_destination": "Al Reem Island, Abu Dhabi, UAE",
+  "retailers": [
+    {
+      "name": "The Bottle Store",
+      "website": "https://www.thebottlestoredelivery.com/",
+      "source_url": "https://www.thebottlestoredelivery.com/",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 100,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Public site states free delivery for orders over AED 100, with certain area exclusions. Standard fee below threshold and exact Al Reem eligibility need confirmation.",
+      "products": [],
+      "catalogue_urls": [
+        "https://thebottlestoredelivery.com/beer",
+        "https://thebottlestoredelivery.com/beer-and-cider"
+      ],
+      "age_gate_required": true
+    },
+    {
+      "name": "High Spirits",
+      "website": "https://highspiritsuae.com/",
+      "source_url": "https://highspiritsuae.com/delivery-information",
+      "currency": "AED",
+      "delivery_fee_aed": 25,
+      "free_delivery_threshold_aed": 90,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official delivery page states AED 25 below AED 90 and free delivery on orders of AED 90 and above across Abu Dhabi and Al Ain. Confirm Al Reem address serviceability at checkout.",
+      "products": [],
+      "catalogue_urls": [
+        "https://highspiritsuae.com/beers.html",
+        "https://highspiritsuae.com/beer-collection.html"
+      ],
+      "age_gate_required": false
+    },
+    {
+      "name": "Windmill Cellar",
+      "website": "https://online.windmillgt.com/shop/",
+      "source_url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 75,
+      "minimum_order_aed": 75,
+      "delivery_policy_notes": "Official shop states free delivery in Abu Dhabi and Al Ain with minimum order AED 75. Standard fee below the minimum is not published in the captured listing; verify at checkout.",
+      "products": [],
+      "catalogue_urls": [
+        "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
+        "https://online.windmillgt.com/product-category/beers/light-beer/",
+        "https://online.windmillgt.com/product-category/beers/craft-beer/",
+        "https://online.windmillgt.com/product-category/beers/strong-beer/"
+      ],
+      "age_gate_required": false
+    },
+    {
+      "name": "CityDrinks",
+      "website": "https://citydrinks.com/",
+      "source_url": "https://citydrinks.com/faq",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": null,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official FAQ confirms delivery in Abu Dhabi and requires location pinning to confirm serviceability. Delivery fee and threshold need checkout verification.",
+      "products": [],
+      "catalogue_urls": [
+        "https://citydrinks.com/c/beer-18",
+        "https://citydrinks.com/c/beers-1913"
+      ],
+      "age_gate_required": false
+    },
+    {
+      "name": "GMP",
+      "website": "https://gmp.ae/",
+      "source_url": "https://gmp.ae/alcohol-products-in-abu-dhabi-wines-spirits-and-beer-cider/",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": null,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Published charges vary by whether the destination is within or outside 10 km: AED 20 below the applicable threshold and free above AED 100 (within 10 km) or AED 200 (outside 10 km); express delivery AED 35. Al Reem delivery zone classification must be confirmed before configuring a fee.",
+      "products": [],
+      "catalogue_urls": [
+        "https://gmp.ae/beer"
+      ],
+      "age_gate_required": true
+    },
+    {
+      "name": "Spinneys Abu Dhabi (Beverage Home Delivery)",
+      "website": "https://www.spinneysauh.com/",
+      "source_url": "https://www.spinneysauh.com/",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 200,
+      "minimum_order_aed": 200,
+      "delivery_policy_notes": "Abu Dhabi beverage-delivery service lists Al Reem Island among covered communities. Public listings state standard delivery free for orders at/above AED 200; express delivery AED 15 in selected areas. Confirm address and applicable minimum/fee at checkout; fee below threshold is not assumed free.",
+      "products": [],
+      "catalogue_urls": [
+        "https://www.spinneysauh.com/shop/beer-cider/beer",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/all",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/type/lager",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/type/craft",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/type/stout",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/top-brands/amstel",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/top-brands/heineken",
+        "https://www.spinneysauh.com/shop/beer-cider/beer/top-brands/kingfisher",
+        "https://www.spinneysauh.com/product/red-horse-can-24-x-50cl-7963",
+        "https://www.spinneysauh.com/product/mannilla-can-24-x-50cl-43176",
+        "https://www.spinneysauh.com/product/budweiser-can-24-x-473cl-3074",
+        "https://www.spinneysauh.com/product/brewdog-black-heart-can-10-x-44cl-46089",
+        "https://www.spinneysauh.com/product/godfather-super-8-strong-cans-24-x-50cl-41239"
+      ],
+      "age_gate_required": false
+    },
+    {
+      "name": "Grapes & Hops",
+      "website": "https://grapesnhops.ae/",
+      "source_url": "https://grapesnhops.ae/",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": null,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official website located, but public online beer catalogue, delivery fee, free-delivery threshold, minimum order and Al Reem delivery eligibility are not yet verified. Do not assume delivery is available or free; confirm directly with the retailer.",
+      "products": [],
+      "catalogue_urls": [
+        "https://grapesnhops.ae/"
+      ],
+      "age_gate_required": false
+    },
+    {
+      "name": "Royal Spirit",
+      "website": "https://royalspirit.ae/",
+      "source_url": "https://royalspirit.ae/pages/shipping-delivery",
+      "currency": "AED",
+      "delivery_fee_aed": 15,
+      "free_delivery_threshold_aed": null,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Published Abu Dhabi standard delivery fee AED 15 (90–120 min); express AED 25 (15–45 min). Abu Dhabi minimum and free-delivery threshold are not published. Al Reem coverage must be confirmed using the delivery address; use standard fee for comparison and do not assume express.",
+      "products": [],
+      "catalogue_urls": [
+        "https://royalspirit.ae/collections/beer"
+      ],
+      "age_gate_required": false
+    }
+  ],
+  "packaging_filter": "cans_only"
+}
