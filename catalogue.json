@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-13T21:33:15.190371+00:00",
+  "generated_at": "2026-12-13T21:34:30.255357+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
+  "retailer_delivery": [
+    {
+      "retailer": "The Bottle Store",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 100,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Public site states free delivery for orders over AED 100, with certain area exclusions. Standard fee below threshold and exact Al Reem eligibility need confirmation."
+    },
+    {
+      "retailer": "High Spirits",
+      "delivery_fee_aed": 25,
+      "free_delivery_threshold_aed": 90,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official delivery page states AED 25 below AED 90 and free delivery on orders of AED 90 and above across Abu Dhabi and Al Ain. Confirm Al Reem address serviceability at checkout."
+    },
+    {
+      "retailer": "Windmill Cellar",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 75,
+      "minimum_order_aed": 75,
+      "delivery_policy_notes": "Official shop states free delivery in Abu Dhabi and Al Ain with minimum order AED 75. Standard fee below the minimum is not published in the captured listing; verify at checkout."
+    },
+    {
+      "retailer": "CityDrinks",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": null,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official FAQ confirms delivery in Abu Dhabi and requires location pinning to confirm serviceability. Delivery fee and threshold need checkout verification."
+    },
+    {
+      "retailer": "GMP",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": null,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Published charges vary by whether the destination is within or outside 10 km: AED 20 below the applicable threshold and free above AED 100 (within 10 km) or AED 200 (outside 10 km); express delivery AED 35. Al Reem delivery zone classification must be confirmed before configuring a fee."
+    },
+    {
+      "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 200,
+      "minimum_order_aed": 200,
+      "delivery_policy_notes": "Abu Dhabi beverage-delivery service lists Al Reem Island among covered communities. Public listings state standard delivery free for orders at/above AED 200; express delivery AED 15 in selected areas. Confirm address and applicable minimum/fee at checkout; fee below threshold is not assumed free."
+    }
+  ],
   "method": "Public HTML catalogue discovery and public product-page price extraction; cans only (explicit can/tin packaging evidence required)",
   "limitations": [
     "Dynamic/API-rendered listings may not appear in static HTML.",
