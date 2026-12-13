@@ -5,27 +5,60 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Abu Dhabi Beer Catalogue</title>
 <style>
-:root{color-scheme:light}*{box-sizing:border-box}body{font:16px system-ui,sans-serif;max-width:1180px;margin:32px auto;padding:0 16px;color:#20242a}h1{margin:0 0 6px}.muted{color:#66717c}.notice{background:#f3f5f7;padding:12px 14px;border-radius:9px;line-height:1.45}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters input,.filters select{font:inherit;padding:10px;border:1px solid #cbd1d8;border-radius:7px;background:white}.filters input{flex:1;min-width:220px}table{width:100%;border-collapse:collapse;margin-top:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e3e6e8;vertical-align:top}th{background:#f7f8f9;position:sticky;top:0}a{color:#145bb5}.stats{display:flex;gap:22px;flex-wrap:wrap;margin:16px 0}.stat strong{font-size:1.25rem;display:block}.small{font-size:.9rem}@media(max-width:700px){table{font-size:14px}th,td{padding:7px}}
+:root{color-scheme:light}*{box-sizing:border-box}body{font:16px system-ui,sans-serif;max-width:1280px;margin:32px auto;padding:0 16px;color:#20242a}h1{margin:0 0 6px}.muted{color:#66717c}.notice{background:#f3f5f7;padding:12px 14px;border-radius:9px;line-height:1.45}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters input,.filters select{font:inherit;padding:10px;border:1px solid #cbd1d8;border-radius:7px;background:white}.filters input{flex:1;min-width:220px}table{width:100%;border-collapse:collapse;margin-top:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e3e6e8;vertical-align:top}th{background:#f7f8f9;position:sticky;top:0}a{color:#145bb5}.stats{display:flex;gap:22px;flex-wrap:wrap;margin:16px 0}.stat strong{font-size:1.25rem;display:block}.small{font-size:.9rem}.unit{white-space:nowrap;font-variant-numeric:tabular-nums}@media(max-width:700px){table{font-size:13px}th,td{padding:7px}}
 </style>
 </head>
 <body>
 <h1>Abu Dhabi Beer Catalogue</h1>
 <p class="muted">Cans and tins only · Delivery destination: Al Reem Island, Abu Dhabi · Prices in AED</p>
-<p class="notice">Catalogue discovery from public retailer listings. Prices are extraction candidates, not checkout-verified offers. Availability and pack sizes may be uncertain. Delivery fees, minimum orders and Al Reem delivery eligibility are not included in these catalogue prices. Listings without explicit can/tin packaging evidence are excluded.</p>
+<p class="notice">Catalogue prices are extraction candidates, not checkout-verified offers. Availability, pack sizes and delivery eligibility may be uncertain. Unit prices are estimates calculated from the listed price and stated can volume; where a multipack count is explicit in the title, that count is used. If the listing omits pack count, the calculation assumes one can, so check the retailer listing before comparing.</p>
 <div class="stats"><div class="stat"><strong id="count">—</strong><span class="muted small">Products</span></div><div class="stat"><strong id="retailers">—</strong><span class="muted small">Retailers</span></div><div class="stat"><strong id="priced">—</strong><span class="muted small">Price candidates</span></div></div>
-<div class="filters"><input id="search" type="search" placeholder="Search brand or product"><select id="retailer"><option value="">All retailers</option></select><select id="price"><option value="">All price statuses</option><option value="priced">Price found</option><option value="unpriced">No price found</option></select></div>
+<div class="filters">
+<input id="search" type="search" placeholder="Search brand or product">
+<select id="retailer"><option value="">All retailers</option></select>
+<select id="price"><option value="">All price statuses</option><option value="priced">Price found</option><option value="unpriced">No price found</option></select>
+<select id="sort" aria-label="Sort products"><option value="brand">Sort: Brand A–Z</option><option value="brand-desc">Sort: Brand Z–A</option><option value="retailer">Sort: Retailer A–Z</option><option value="price-asc">Sort: Price low–high</option><option value="price-desc">Sort: Price high–low</option><option value="unit-asc">Sort: AED/litre low–high</option><option value="unit-desc">Sort: AED/litre high–low</option></select>
+</div>
 <p id="updated" class="muted small">Loading catalogue…</p>
-<div style="overflow-x:auto"><table><thead><tr><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Availability signal</th></tr></thead><tbody id="rows"><tr><td colspan="5">Loading…</td></tr></tbody></table></div>
+<div style="overflow-x:auto"><table><thead><tr><th>Brand</th><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Unit price</th><th>Availability signal</th><th>Listing</th></tr></thead><tbody id="rows"><tr><td colspan="8">Loading…</td></tr></tbody></table></div>
 <script>
 let products=[];
 const money=v=>v==null?'—':'AED '+Number(v).toFixed(2);
+function brandOf(name){
+ let s=String(name||'').replace(/^(?:best seller|our pick)\s+/i,'').replace(/^(?:netherlands|singapore|belgium|germany|uae)\s+/i,'').trim();
+ return (s.match(/^[A-Za-zÀ-ÿ0-9&'.-]+/)||['Unknown'])[0].replace(/[.,]$/,'');
+}
+function packCount(p){
+ if(p.pack_size && Number(p.pack_size)>0)return Number(p.pack_size);
+ const m=String(p.name||'').match(/\b(\d{1,2})\s*[x×]\s*\d+(?:\.\d+)?\s*(?:ml|cl)\b/i);
+ return m?Number(m[1]):1;
+}
+function unitPrice(p){
+ const price=p.page_price_aed,ml=Number(p.unit_volume_ml),count=packCount(p);
+ if(price==null||!Number.isFinite(ml)||ml<=0)return null;
+ return {perL:Number(price)/(ml*count/1000),perCan:Number(price)/count,count};
+}
 function render(){
- const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value;
- const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
+ const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value,sort=document.getElementById('sort').value;
+ const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||brandOf(p.name).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
+ shown.sort((a,b)=>{
+  const ba=brandOf(a.name).toLowerCase(),bb=brandOf(b.name).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL;
+  if(sort==='brand')return ba.localeCompare(bb)||String(a.name).localeCompare(String(b.name));
+  if(sort==='brand-desc')return bb.localeCompare(ba)||String(a.name).localeCompare(String(b.name));
+  if(sort==='retailer')return String(a.retailer).localeCompare(String(b.retailer))||ba.localeCompare(bb);
+  if(sort==='price-asc'||sort==='price-desc')return (a.page_price_aed==null?1:b.page_price_aed==null?-1:sort==='price-asc'?pa-pb:pb-pa);
+  if(sort==='unit-asc'||sort==='unit-desc')return (ua==null?1:ub==null?-1:sort==='unit-asc'?ua-ub:ub-ua);
+  return 0;
+ });
  const body=document.getElementById('rows');body.replaceChildren();
- if(!shown.length){body.innerHTML='<tr><td colspan="5">No matching products.</td></tr>'}
- shown.forEach(p=>{const tr=document.createElement('tr');const vals=[p.retailer,p.name,(p.pack_size||'')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml':''),money(p.page_price_aed),p.availability||'Unconfirmed'];vals.forEach(v=>{const td=document.createElement('td');td.textContent=v||'—';tr.appendChild(td)});const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View listing';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)});
- document.getElementById('updated').textContent='Showing '+shown.length+' of '+products.length+' products';
+ if(!shown.length){body.innerHTML='<tr><td colspan="8">No matching products.</td></tr>'}
+ shown.forEach(p=>{
+  const tr=document.createElement('tr'),u=unitPrice(p);
+  const vals=[brandOf(p.name),p.retailer,p.name,(p.pack_size||'')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml':''),money(p.page_price_aed),u?'AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can':'—',p.availability||'Unconfirmed'];
+  vals.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v||'—';if(i===5)td.className='unit';tr.appendChild(td)});
+  const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)
+ });
+ document.getElementById('updated').textContent='Showing '+shown.length+' of '+products.length+' products · unit price = listed price ÷ estimated pack volume';
 }
 fetch('./catalogue.json').then(r=>{if(!r.ok)throw Error('Catalogue data unavailable');return r.json()}).then(data=>{
  products=data.products||[];const names=[...new Set(products.map(p=>p.retailer).filter(Boolean))].sort();
@@ -33,6 +66,6 @@ fetch('./catalogue.json').then(r=>{if(!r.ok)throw Error('Catalogue data unavaila
  document.getElementById('count').textContent=products.length;document.getElementById('retailers').textContent=names.length;document.getElementById('priced').textContent=products.filter(p=>p.page_price_aed!=null).length;
  document.getElementById('updated').textContent='Catalogue snapshot: '+(data.generated_at||'date unavailable');render();
 }).catch(e=>{document.getElementById('updated').textContent='Could not load catalogue data: '+e.message});
-['search','retailer','price'].forEach(id=>document.getElementById(id).addEventListener(id==='search'?'input':'change',render));
+['search','retailer','price','sort'].forEach(id=>document.getElementById(id).addEventListener(id==='search'?'input':'change',render));
 </script>
 </body></html>
