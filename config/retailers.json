@@ -90,8 +90,8 @@
       "currency": "AED",
       "delivery_fee_aed": null,
       "free_delivery_threshold_aed": 200,
-      "minimum_order_aed": 200,
-      "delivery_policy_notes": "Abu Dhabi beverage-delivery service lists Al Reem Island among covered communities. Public listings state standard delivery free for orders at/above AED 200; express delivery AED 15 in selected areas. Confirm address and applicable minimum/fee at checkout; fee below threshold is not assumed free.",
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Abu Dhabi beverage-delivery service lists Al Reem Island among covered communities. Public listings state standard delivery is free for orders at/above AED 200; express delivery AED 15 in selected areas. This is a free-delivery threshold, not a confirmed minimum order. Confirm address and any fee below threshold at checkout; fee below threshold is not assumed free.",
       "products": [],
       "catalogue_urls": [
         "https://www.spinneysauh.com/shop/beer-cider/beer",
