@@ -31,7 +31,7 @@ function brandOf(p){
 }
 function packCount(p){
  if(p.pack_size && Number(p.pack_size)>0)return Number(p.pack_size);
- const name=String(p.name||'');
+ const name=String(p.page_name||p.name||'');
  const m=name.match(/\b(\d{1,2})\s*(?:x|×|pack\s*of)\s*\d+(?:\.\d+)?\s*(?:ml|cl|l)\b/i)||name.match(/\b(\d{1,2})\s*(?:cans?|tins?)\b/i);
  if(m)return Number(m[1]);
  if(/\b(?:can|tin)\b/i.test(name)&&! /\b(?:cans|tins)\b/i.test(name))return 1;
@@ -44,7 +44,7 @@ function unitPrice(p){
 }
 function render(){
  const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value,sort=document.getElementById('sort').value;
- const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||brandOf(p).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
+ const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||String(p.page_name||'').toLowerCase().includes(q)||brandOf(p).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
  shown.sort((a,b)=>{
   const ba=brandOf(a).toLowerCase(),bb=brandOf(b).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL,ca=unitPrice(a)?.perCan,cb=unitPrice(b)?.perCan;
   if(sort==='brand')return ba.localeCompare(bb)||String(a.name).localeCompare(String(b.name));
@@ -61,7 +61,7 @@ function render(){
   const tr=document.createElement('tr'),u=unitPrice(p);
   const packLabel=(p.pack_size?String(p.pack_size)+' cans':'Pack count unknown')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml/can':' · volume unknown');
   const unitLabel=u?'AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can':(p.page_price_aed==null?'—':'Not calculated: pack count or volume unknown');
-  const vals=[brandOf(p),p.retailer,p.name,packLabel,money(p.page_price_aed),unitLabel,p.availability||'Unconfirmed'];
+  const vals=[brandOf(p),p.retailer,(p.page_name||p.name),packLabel,money(p.page_price_aed),unitLabel,p.availability||'Unconfirmed'];
   vals.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v||'—';if(i===5)td.className='unit';tr.appendChild(td)});
   const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)
  });
