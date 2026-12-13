@@ -20,10 +20,13 @@ PRODUCT_PATH = re.compile(r"/(?:product|products|p)/[^/?#]+|/[^/?#]+\.html$|/[^/
 PRICE = re.compile(r"(?:AED|د\.إ\.?|دإ)?\s*([0-9][0-9,]*(?:\.[0-9]{1,2})?)", re.I)
 CAN_PACKAGING = re.compile(r"\b(?:cans?|tins?)\b", re.I)
 BOTTLE_PACKAGING = re.compile(r"\b(?:glass\s+)?bottles?\b|\b(?:btl|bottling)\b", re.I)
+NON_BEER_PRODUCT = re.compile(r"\b(?:cider|hard seltzer|ready[- ]to[- ]drink|rtd)\b", re.I)
 AGE_GATE = re.compile(r"must be 21(?:[+]| and above)|requires? you to be 21|over 21 to enter|age verification|age-confirmation|confirm.*21", re.I)
 
 
 def is_can_product(name: str | None, packaging_evidence: str | None = None) -> bool:
+    if NON_BEER_PRODUCT.search(name or ""):
+        return False
     evidence = " ".join(part for part in (name or "", packaging_evidence or "") if part).lower()
     return not BOTTLE_PACKAGING.search(evidence) and bool(CAN_PACKAGING.search(evidence))
 
@@ -320,7 +323,7 @@ def enrich_product(session: requests.Session, item: dict) -> dict:
             unit = pack.group(3).lower()
             result["unit_volume_ml"] = int(amount * (1000 if unit == "l" else 10 if unit == "cl" else 1))
         else:
-            count = re.search(r"\b(\d{1,2})\s*(?:cans?|tins?)\b", evidence, re.I)
+            count = re.search(r"\b(\d{1,2})\s*(?:cans?|tins?)\b", evidence, re.I) or re.search(r"\b(\d{1,2})\s*[- ]?pack\b", evidence, re.I)
             if count:
                 result["pack_size"] = int(count.group(1))
             size = re.search(r"\b(\d+(?:\.\d+)?)\s*(ml|cl|l)\b", evidence, re.I)
