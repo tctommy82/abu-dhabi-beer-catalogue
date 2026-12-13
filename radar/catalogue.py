@@ -315,7 +315,7 @@ def enrich_product(session: requests.Session, item: dict) -> dict:
         if result["page_price_aed"] is not None:
             result["price_status"] = "extracted"
         # Parse pack metadata from the product title, not unrelated page recommendations.
-        evidence = title or item.get("name") or ""
+        evidence = " ".join(str(part) for part in (title, item.get("name"), item.get("url")) if part)
         pack = re.search(r"\b(\d{1,2})\s*(?:x|×|pack\s*of)\s*(\d+(?:\.\d+)?)\s*(ml|cl|l)\b", evidence, re.I)
         if pack:
             result["pack_size"] = int(pack.group(1))
