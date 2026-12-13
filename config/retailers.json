@@ -140,6 +140,21 @@
         "https://royalspirit.ae/collections/beer"
       ],
       "age_gate_required": false
+    },
+    {
+      "name": "House of Grapes",
+      "website": "https://www.hofgrapes.com/",
+      "source_url": "https://www.hofgrapes.com/product-category/beer/",
+      "currency": "AED",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 75,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official site advertises free delivery above AED 75 within city limits and same-day delivery up to 9 PM. It does not publish the fee below the threshold or explicitly confirm Al Reem coverage; fee and exact address eligibility must be confirmed.",
+      "products": [],
+      "catalogue_urls": [
+        "https://www.hofgrapes.com/product-category/beer/"
+      ],
+      "age_gate_required": false
     }
   ],
   "packaging_filter": "cans_only"
