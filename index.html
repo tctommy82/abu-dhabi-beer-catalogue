@@ -11,7 +11,7 @@
 <body>
 <h1>Abu Dhabi Beer Catalogue</h1>
 <p class="muted">Cans and tins only · Delivery destination: Al Reem Island, Abu Dhabi · Prices in AED</p>
-<p class="notice">Catalogue prices are extraction candidates, not checkout-verified offers. Availability, pack sizes and delivery eligibility may be uncertain. Unit prices are estimates calculated from the listed price and stated can volume; where a multipack count is explicit in the title, that count is used. If the listing omits pack count, the calculation assumes one can, so check the retailer listing before comparing.</p>
+<p class="notice">Catalogue prices are extraction candidates, not checkout-verified offers. Availability, pack sizes and delivery eligibility may be uncertain. Unit prices are calculated only when both can volume and pack count are identified. A singular can/tin listing is treated as one can; plural or unclear pack counts are left blank rather than guessed. Prices remain extraction candidates, not checkout-verified offers.</p>
 <div class="stats"><div class="stat"><strong id="count">—</strong><span class="muted small">Products</span></div><div class="stat"><strong id="retailers">—</strong><span class="muted small">Retailers</span></div><div class="stat"><strong id="priced">—</strong><span class="muted small">Price candidates</span></div></div>
 <div class="filters">
 <input id="search" type="search" placeholder="Search brand or product">
@@ -24,25 +24,29 @@
 <script>
 let products=[];
 const money=v=>v==null?'—':'AED '+Number(v).toFixed(2);
-function brandOf(name){
- let s=String(name||'').replace(/^(?:best seller|our pick)\s+/i,'').replace(/^(?:netherlands|singapore|belgium|germany|uae)\s+/i,'').trim();
+function brandOf(p){
+ if(p.brand)return String(p.brand);
+ let s=String(p.name||'').replace(/^(?:best seller|our pick)\s+/i,'').replace(/^(?:netherlands|singapore|belgium|germany|uae)\s+/i,'').trim();
  return (s.match(/^[A-Za-zÀ-ÿ0-9&'.-]+/)||['Unknown'])[0].replace(/[.,]$/,'');
 }
 function packCount(p){
  if(p.pack_size && Number(p.pack_size)>0)return Number(p.pack_size);
- const m=String(p.name||'').match(/\b(\d{1,2})\s*[x×]\s*\d+(?:\.\d+)?\s*(?:ml|cl)\b/i);
- return m?Number(m[1]):1;
+ const name=String(p.name||'');
+ const m=name.match(/\b(\d{1,2})\s*(?:x|×|pack\s*of)\s*\d+(?:\.\d+)?\s*(?:ml|cl|l)\b/i)||name.match(/\b(\d{1,2})\s*(?:cans?|tins?)\b/i);
+ if(m)return Number(m[1]);
+ if(/\b(?:can|tin)\b/i.test(name)&&! /\b(?:cans|tins)\b/i.test(name))return 1;
+ return null;
 }
 function unitPrice(p){
  const price=p.page_price_aed,ml=Number(p.unit_volume_ml),count=packCount(p);
- if(price==null||!Number.isFinite(ml)||ml<=0)return null;
+ if(price==null||!Number.isFinite(ml)||ml<=0||count==null)return null;
  return {perL:Number(price)/(ml*count/1000),perCan:Number(price)/count,count};
 }
 function render(){
  const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value,sort=document.getElementById('sort').value;
- const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||brandOf(p.name).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
+ const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||brandOf(p).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
  shown.sort((a,b)=>{
-  const ba=brandOf(a.name).toLowerCase(),bb=brandOf(b.name).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL;
+  const ba=brandOf(a).toLowerCase(),bb=brandOf(b).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL;
   if(sort==='brand')return ba.localeCompare(bb)||String(a.name).localeCompare(String(b.name));
   if(sort==='brand-desc')return bb.localeCompare(ba)||String(a.name).localeCompare(String(b.name));
   if(sort==='retailer')return String(a.retailer).localeCompare(String(b.retailer))||ba.localeCompare(bb);
@@ -54,11 +58,13 @@ function render(){
  if(!shown.length){body.innerHTML='<tr><td colspan="8">No matching products.</td></tr>'}
  shown.forEach(p=>{
   const tr=document.createElement('tr'),u=unitPrice(p);
-  const vals=[brandOf(p.name),p.retailer,p.name,(p.pack_size||'')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml':''),money(p.page_price_aed),u?'AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can':'—',p.availability||'Unconfirmed'];
+  const packLabel=(p.pack_size?String(p.pack_size)+' cans':'Pack count unknown')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml/can':' · volume unknown');
+  const unitLabel=u?'AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can':(p.page_price_aed==null?'—':'Not calculated: pack count or volume unknown');
+  const vals=[brandOf(p),p.retailer,p.name,packLabel,money(p.page_price_aed),unitLabel,p.availability||'Unconfirmed'];
   vals.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v||'—';if(i===5)td.className='unit';tr.appendChild(td)});
   const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)
  });
- document.getElementById('updated').textContent='Showing '+shown.length+' of '+products.length+' products · unit price = listed price ÷ estimated pack volume';
+ document.getElementById('updated').textContent='Showing '+shown.length+' of '+products.length+' products · unit prices shown only where pack count and can volume are identified';
 }
 fetch('./catalogue.json').then(r=>{if(!r.ok)throw Error('Catalogue data unavailable');return r.json()}).then(data=>{
  products=data.products||[];const names=[...new Set(products.map(p=>p.retailer).filter(Boolean))].sort();
