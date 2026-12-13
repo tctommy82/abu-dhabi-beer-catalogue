@@ -1,42 +1,38 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Abu Dhabi Beer Deal Radar</title>
-  <style>
-    body{font:16px system-ui,sans-serif;max-width:1100px;margin:40px auto;padding:0 18px;color:#20242a}
-    h1{margin-bottom:4px} .muted{color:#626b75} .notice{padding:12px;background:#f3f5f7;border-radius:8px}
-    table{width:100%;border-collapse:collapse;margin-top:20px} th,td{text-align:left;padding:10px;border-bottom:1px solid #e3e6e8}
-    th{background:#f7f8f9} .status{font-weight:600} a{color:#145bb5}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abu Dhabi Beer Catalogue</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{font:16px system-ui,sans-serif;max-width:1180px;margin:32px auto;padding:0 16px;color:#20242a}h1{margin:0 0 6px}.muted{color:#66717c}.notice{background:#f3f5f7;padding:12px 14px;border-radius:9px;line-height:1.45}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters input,.filters select{font:inherit;padding:10px;border:1px solid #cbd1d8;border-radius:7px;background:white}.filters input{flex:1;min-width:220px}table{width:100%;border-collapse:collapse;margin-top:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e3e6e8;vertical-align:top}th{background:#f7f8f9;position:sticky;top:0}a{color:#145bb5}.stats{display:flex;gap:22px;flex-wrap:wrap;margin:16px 0}.stat strong{font-size:1.25rem;display:block}.small{font-size:.9rem}@media(max-width:700px){table{font-size:14px}th,td{padding:7px}}
+</style>
 </head>
 <body>
-  <h1>Abu Dhabi Beer Deal Radar</h1>
-  <p class="muted">Delivery destination: Al Reem Island, Abu Dhabi · Currency: AED</p>
-  <p class="notice">This dashboard only shows configured public product listings. No retailer prices are verified yet. Coverage expands as retailer URLs and extraction rules are tested. Delivered totals are only ranked when delivery terms are known.</p>
-  <p id="updated" class="muted">Loading latest snapshot…</p>
-  <table>
-    <thead><tr><th>Retailer</th><th>Brand / product</th><th>Pack</th><th>Product price</th><th>Delivered pack</th><th>AED / unit</th><th>AED / litre</th><th>Status</th></tr></thead>
-    <tbody id="rows"><tr><td colspan="8">No observations yet.</td></tr></tbody>
-  </table>
-  <script>
-    fetch('./latest.csv').then(r=>{if(!r.ok)throw new Error('No CSV snapshot yet');return r.text()})
-      .then(text=>{
-        const lines=text.trim().split(/\r?\n/); if(lines.length<2) return;
-        const headers=lines[0].split(',');
-        const data=lines.slice(1).map(line=>{const cells=line.match(/("([^"]|"")*"|[^,]*)(,|$)/g)||[];return cells.map(c=>c.replace(/,$/,'').replace(/^"|"$/g,'').replace(/""/g,'"'))})
-          .filter(row=>row.length>1);
-        const idx=Object.fromEntries(headers.map((h,i)=>[h,i]));
-        const tbody=document.getElementById('rows');tbody.innerHTML='';
-        data.forEach(row=>{
-          const tr=document.createElement('tr');
-          const values=['retailer','product_name','pack_size','product_price_aed','delivered_pack_aed','delivered_unit_aed','delivered_litre_aed','status'];
-          values.forEach(key=>{const td=document.createElement('td');let v=row[idx[key]]||'—';if(key==='product_price_aed'||key==='delivered_pack_aed'||key==='delivered_unit_aed'||key==='delivered_litre_aed')v=v==='—'?'—':'AED '+Number(v).toFixed(2);if(key==='status')td.className='status';td.textContent=v;tr.appendChild(td)});
-          tbody.appendChild(tr);
-        });
-        document.getElementById('updated').textContent='Latest check: '+(data[0]?.[idx.checked_at]||'unknown')+' · '+data.length+' observations';
-      }).catch(()=>{document.getElementById('updated').textContent='No price snapshot yet. Configure retailer product URLs and run the daily workflow.'});
-  </script>
-</body>
-</html>
+<h1>Abu Dhabi Beer Catalogue</h1>
+<p class="muted">Cans and tins only · Delivery destination: Al Reem Island, Abu Dhabi · Prices in AED</p>
+<p class="notice">Catalogue discovery from public retailer listings. Prices are extraction candidates, not checkout-verified offers. Availability and pack sizes may be uncertain. Delivery fees, minimum orders and Al Reem delivery eligibility are not included in these catalogue prices. Listings without explicit can/tin packaging evidence are excluded.</p>
+<div class="stats"><div class="stat"><strong id="count">—</strong><span class="muted small">Products</span></div><div class="stat"><strong id="retailers">—</strong><span class="muted small">Retailers</span></div><div class="stat"><strong id="priced">—</strong><span class="muted small">Price candidates</span></div></div>
+<div class="filters"><input id="search" type="search" placeholder="Search brand or product"><select id="retailer"><option value="">All retailers</option></select><select id="price"><option value="">All price statuses</option><option value="priced">Price found</option><option value="unpriced">No price found</option></select></div>
+<p id="updated" class="muted small">Loading catalogue…</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Availability signal</th></tr></thead><tbody id="rows"><tr><td colspan="5">Loading…</td></tr></tbody></table></div>
+<script>
+let products=[];
+const money=v=>v==null?'—':'AED '+Number(v).toFixed(2);
+function render(){
+ const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value;
+ const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
+ const body=document.getElementById('rows');body.replaceChildren();
+ if(!shown.length){body.innerHTML='<tr><td colspan="5">No matching products.</td></tr>'}
+ shown.forEach(p=>{const tr=document.createElement('tr');const vals=[p.retailer,p.name,(p.pack_size||'')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml':''),money(p.page_price_aed),p.availability||'Unconfirmed'];vals.forEach(v=>{const td=document.createElement('td');td.textContent=v||'—';tr.appendChild(td)});const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View listing';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)});
+ document.getElementById('updated').textContent='Showing '+shown.length+' of '+products.length+' products';
+}
+fetch('./catalogue.json').then(r=>{if(!r.ok)throw Error('Catalogue data unavailable');return r.json()}).then(data=>{
+ products=data.products||[];const names=[...new Set(products.map(p=>p.retailer).filter(Boolean))].sort();
+ names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;document.getElementById('retailer').appendChild(o)});
+ document.getElementById('count').textContent=products.length;document.getElementById('retailers').textContent=names.length;document.getElementById('priced').textContent=products.filter(p=>p.page_price_aed!=null).length;
+ document.getElementById('updated').textContent='Catalogue snapshot: '+(data.generated_at||'date unavailable');render();
+}).catch(e=>{document.getElementById('updated').textContent='Could not load catalogue data: '+e.message});
+['search','retailer','price'].forEach(id=>document.getElementById(id).addEventListener(id==='search'?'input':'change',render));
+</script>
+</body></html>
