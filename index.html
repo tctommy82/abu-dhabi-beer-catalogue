@@ -11,7 +11,7 @@
 <body>
 <h1>Abu Dhabi Beer Catalogue</h1>
 <p class="muted">Cans and tins only · Delivery destination: Al Reem Island, Abu Dhabi · Prices in AED</p>
-<p class="notice">Catalogue prices are extraction candidates, not checkout-verified offers. Availability, pack sizes and delivery eligibility may be uncertain. Unit prices are calculated only when both can volume and pack count are identified. A singular can/tin listing is treated as one can; plural or unclear pack counts are left blank rather than guessed. Retailer coverage is intentionally partial: sources requiring age confirmation are not crawled. Prices remain extraction candidates, not checkout-verified offers.</p>
+<p class="notice">Catalogue prices are extraction candidates, not checkout-verified offers. Availability, pack sizes and delivery eligibility may be uncertain. Unit prices are calculated only when both can volume and pack count are identified. A singular can/tin listing is treated as one can; plural or unclear pack counts are left blank rather than guessed. Retailer coverage is intentionally partial: sources requiring age confirmation are not crawled. The delivery column is a one-pack basket estimate only; it reports minimum-order or fee gaps rather than guessing. Prices remain extraction candidates, not checkout-verified offers.</p>
 <div class="stats"><div class="stat"><strong id="count">—</strong><span class="muted small">Products</span></div><div class="stat"><strong id="retailers">—</strong><span class="muted small">Retailers</span></div><div class="stat"><strong id="priced">—</strong><span class="muted small">Price candidates</span></div></div>
 <div class="filters">
 <input id="search" type="search" placeholder="Search brand or product">
@@ -20,9 +20,9 @@
 <select id="sort" aria-label="Sort products"><option value="brand">Sort: Brand A–Z</option><option value="brand-desc">Sort: Brand Z–A</option><option value="retailer">Sort: Retailer A–Z</option><option value="price-asc">Sort: Price low–high</option><option value="price-desc">Sort: Price high–low</option><option value="unit-asc">Sort: AED/litre low–high</option><option value="unit-desc">Sort: AED/litre high–low</option><option value="can-asc">Sort: AED/can low–high</option><option value="can-desc">Sort: AED/can high–low</option></select>
 </div>
 <p id="updated" class="muted small">Loading catalogue…</p>
-<div style="overflow-x:auto"><table><thead><tr><th>Brand</th><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Unit price</th><th>Availability signal</th><th>Listing</th></tr></thead><tbody id="rows"><tr><td colspan="8">Loading…</td></tr></tbody></table></div>
+<div style="overflow-x:auto"><table><thead><tr><th>Brand</th><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Unit price</th><th>Delivery (one pack)</th><th>Availability signal</th><th>Listing</th></tr></thead><tbody id="rows"><tr><td colspan="9">Loading…</td></tr></tbody></table></div>
 <script>
-let products=[];
+let products=[],deliveryRules={};
 const money=v=>v==null?'—':'AED '+Number(v).toFixed(2);
 function brandOf(p){
  if(p.brand)return String(p.brand);
@@ -41,6 +41,17 @@ function unitPrice(p){
  const price=p.page_price_aed,ml=Number(p.unit_volume_ml),count=packCount(p);
  if(price==null||!Number.isFinite(ml)||ml<=0||count==null)return null;
  return {perL:Number(price)/(ml*count/1000),perCan:Number(price)/count,count};
+}
+function deliveryLabel(p){
+ if(p.page_price_aed==null)return 'No price';
+ const rule=deliveryRules[p.retailer];
+ if(!rule)return 'Delivery rule unavailable';
+ const price=Number(p.page_price_aed);
+ if(rule.minimum_order_aed!=null&&price<Number(rule.minimum_order_aed))return 'Below AED '+Number(rule.minimum_order_aed).toFixed(2)+' minimum';
+ let fee=rule.delivery_fee_aed;
+ if(rule.free_delivery_threshold_aed!=null&&price>=Number(rule.free_delivery_threshold_aed))fee=0;
+ if(fee==null)return 'Delivery fee unknown';
+ return money(price+Number(fee));
 }
 function render(){
  const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value,sort=document.getElementById('sort').value;
@@ -61,14 +72,14 @@ function render(){
   const tr=document.createElement('tr'),u=unitPrice(p);
   const packLabel=(p.pack_size?String(p.pack_size)+' cans':'Pack count unknown')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml/can':' · volume unknown');
   const unitLabel=u?'AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can':(p.page_price_aed==null?'—':'Not calculated: pack count or volume unknown');
-  const vals=[brandOf(p),p.retailer,(p.page_name||p.name),packLabel,money(p.page_price_aed),unitLabel,p.availability||'Unconfirmed'];
+  const vals=[brandOf(p),p.retailer,(p.page_name||p.name),packLabel,money(p.page_price_aed),unitLabel,deliveryLabel(p),p.availability||'Unconfirmed'];
   vals.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v||'—';if(i===5)td.className='unit';tr.appendChild(td)});
   const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)
  });
  document.getElementById('updated').textContent='Showing '+shown.length+' of '+products.length+' products · unit prices shown only where pack count and can volume are identified';
 }
 fetch('./catalogue.json').then(r=>{if(!r.ok)throw Error('Catalogue data unavailable');return r.json()}).then(data=>{
- products=data.products||[];const names=[...new Set(products.map(p=>p.retailer).filter(Boolean))].sort();
+ products=data.products||[];deliveryRules={};(data.retailer_delivery||[]).forEach(r=>deliveryRules[r.retailer]=r);const names=[...new Set(products.map(p=>p.retailer).filter(Boolean))].sort();
  names.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;document.getElementById('retailer').appendChild(o)});
  document.getElementById('count').textContent=products.length;document.getElementById('retailers').textContent=names.length;document.getElementById('priced').textContent=products.filter(p=>p.page_price_aed!=null).length;
  document.getElementById('updated').textContent='Catalogue snapshot: '+(data.generated_at||'date unavailable');render();
