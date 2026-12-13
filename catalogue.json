@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:43:20.166129+00:00",
+  "generated_at": "2026-12-13T21:44:53.785173+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -57,6 +57,13 @@
       "free_delivery_threshold_aed": null,
       "minimum_order_aed": null,
       "delivery_policy_notes": "Published Abu Dhabi standard delivery fee AED 15 (90–120 min); express AED 25 (15–45 min). Abu Dhabi minimum and free-delivery threshold are not published. Al Reem coverage must be confirmed using the delivery address; use standard fee for comparison and do not assume express."
+    },
+    {
+      "retailer": "House of Grapes",
+      "delivery_fee_aed": null,
+      "free_delivery_threshold_aed": 75,
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Official site advertises free delivery above AED 75 within city limits and same-day delivery up to 9 PM. It does not publish the fee below the threshold or explicitly confirm Al Reem coverage; fee and exact address eligibility must be confirmed."
     }
   ],
   "method": "Public HTML catalogue discovery and public product-page price extraction; cans only (explicit can/tin packaging evidence required)",
@@ -102,7 +109,7 @@
         "https://highspiritsuae.com/beer-collection.html"
       ],
       "pages_checked": 10,
-      "products_discovered": 55,
+      "products_discovered": 51,
       "page_results": [
         {
           "url": "https://highspiritsuae.com/beers.html",
@@ -122,21 +129,21 @@
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 8,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=4",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 8,
+          "products_discovered": 7,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=5",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
@@ -413,11 +420,28 @@
           "error": "age_gate_interstitial; product data not accessed"
         }
       ]
+    },
+    {
+      "retailer": "House of Grapes",
+      "catalogue_sources": [
+        "https://www.hofgrapes.com/product-category/beer/"
+      ],
+      "pages_checked": 1,
+      "products_discovered": 5,
+      "page_results": [
+        {
+          "url": "https://www.hofgrapes.com/product-category/beer/",
+          "status": 200,
+          "title": "BEER - House of Grapes",
+          "products_discovered": 5,
+          "error": null
+        }
+      ]
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 107,
-    "prices_extracted": 86,
+    "pages_attempted": 108,
+    "prices_extracted": 90,
     "pages_with_errors": 0
   },
   "products": [
@@ -722,25 +746,6 @@
       "unit_volume_ml": 500,
       "page_name": "Bitburger Can 50cl",
       "brand": "Bitburger",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Blackthorn Dry Cider Cans 50cl",
-      "url": "https://highspiritsuae.com/blackthorn-dry-cider-can-50cl-33103-4163.html",
-      "price_aed": "50",
-      "packaging_evidence": "Blackthorn Out of Stock Blackthorn Dry Cider Cans 50cl Special Price 135.00 Regular Price 165.00 Incl. All Taxes & VAT Add to Cart",
-      "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=4",
-      "extraction": "product_card",
-      "retailer": "High Spirits",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
-      "pack_size": null,
-      "unit_volume_ml": 500,
-      "page_name": "Blackthorn Dry Cider Cans 50cl",
-      "brand": "Blackthorn",
       "brand_source": "name_guess",
       "product_page_status": 200
     },
@@ -1064,63 +1069,6 @@
       "unit_volume_ml": 500,
       "page_name": "Kingfisher Strong Can 50cl",
       "brand": "Kingfisher",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Kiss Cherry With Real Juice Cider Can 5ocl",
-      "url": "https://highspiritsuae.com/kiss-cherry-with-real-juice-cider-can-5ocl-31155-4128.html",
-      "price_aed": "5",
-      "packaging_evidence": "Kiss Out of Stock Kiss Cherry With Real Juice Cider Can 5ocl 149.00 Incl. All Taxes & VAT Add to Cart",
-      "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=3",
-      "extraction": "product_card",
-      "retailer": "High Spirits",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
-      "pack_size": null,
-      "unit_volume_ml": null,
-      "page_name": "Kiss Cherry With Real Juice Cider Can 5ocl",
-      "brand": "Kiss",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Kiss Peach Vanilla With Natural Juice Cider Can 50cl",
-      "url": "https://highspiritsuae.com/kiss-peach-vanilla-with-natural-juice-cider-can-50cl-33147-n-5540.html",
-      "price_aed": "50",
-      "packaging_evidence": "Kiss Out of Stock Kiss Peach Vanilla With Natural Juice Cider Can 50cl 7.00 Incl. All Taxes & VAT Add to Cart",
-      "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=5",
-      "extraction": "product_card",
-      "retailer": "High Spirits",
-      "page_price_aed": 7.0,
-      "price_status": "extracted",
-      "price_source": "selector:[itemprop=\"price\"]",
-      "pack_size": null,
-      "unit_volume_ml": 500,
-      "page_name": "Kiss Peach Vanilla With Natural Juice Cider Can 50cl",
-      "brand": "Kiss",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Kiss Pear With Real Juice Cider Can 50cl",
-      "url": "https://highspiritsuae.com/kiss-pear-with-real-juice-cider-can-50cl-31154-4127.html",
-      "price_aed": "50",
-      "packaging_evidence": "Kiss Out of Stock Kiss Pear With Real Juice Cider Can 50cl 149.00 Incl. All Taxes & VAT Add to Cart",
-      "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=3",
-      "extraction": "product_card",
-      "retailer": "High Spirits",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
-      "pack_size": null,
-      "unit_volume_ml": 500,
-      "page_name": "Kiss Pear With Real Juice Cider Can 50cl",
-      "brand": "Kiss",
       "brand_source": "name_guess",
       "product_page_status": 200
     },
@@ -1635,6 +1583,86 @@
       "page_name": "Warsteiner Premium Can 50cl",
       "brand": "Warsteiner",
       "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": null,
+      "url": "https://www.hofgrapes.com/product/singha-beer-can-49cl/",
+      "price_aed": "49",
+      "packaging_evidence": "SINGHA BEER CAN 49CL (12-Pack) 65.00 Add to cart Details",
+      "availability": "out_of_stock",
+      "source_page": "https://www.hofgrapes.com/product-category/beer/",
+      "extraction": "product_card",
+      "retailer": "House of Grapes",
+      "page_price_aed": 65.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "product_page_status": 200
+    },
+    {
+      "name": null,
+      "url": "https://www.hofgrapes.com/product/budweiser-can-50cl/",
+      "price_aed": "500",
+      "packaging_evidence": "BUDWEISER CAN 500ML (24-Pack) 168.00 Add to cart Details",
+      "availability": "out_of_stock",
+      "source_page": "https://www.hofgrapes.com/product-category/beer/",
+      "extraction": "product_card",
+      "retailer": "House of Grapes",
+      "page_price_aed": 168.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "product_page_status": 200
+    },
+    {
+      "name": null,
+      "url": "https://www.hofgrapes.com/product/red-horse-can-500ml-x24/",
+      "price_aed": "500",
+      "packaging_evidence": "Sale! RED HORSE CAN 500ml (24-Pack) 120.00 Original price was:  120.00. 105.00 Current price is:  105.00. Add to cart Details",
+      "availability": "availability_uncertain",
+      "source_page": "https://www.hofgrapes.com/product-category/beer/",
+      "extraction": "product_card",
+      "retailer": "House of Grapes",
+      "page_price_aed": 105.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "product_page_status": 200
+    },
+    {
+      "name": null,
+      "url": "https://www.hofgrapes.com/product/budweiser-33cl-can/",
+      "price_aed": "33",
+      "packaging_evidence": "BUDWEISER 33CL CAN (24-Pack) 130.00 Add to cart Details",
+      "availability": "out_of_stock",
+      "source_page": "https://www.hofgrapes.com/product-category/beer/",
+      "extraction": "product_card",
+      "retailer": "House of Grapes",
+      "page_price_aed": 130.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "product_page_status": 200
+    },
+    {
+      "name": null,
+      "url": "https://www.hofgrapes.com/product/kingfisher-strong-can-500ml-x-24/",
+      "price_aed": "500",
+      "packaging_evidence": "KINGFISHER STRONG CAN 500ml (24-Pack) 115.00 Add to cart Details",
+      "availability": "out_of_stock",
+      "source_page": "https://www.hofgrapes.com/product-category/beer/",
+      "extraction": "product_card",
+      "retailer": "House of Grapes",
+      "page_price_aed": 115.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
       "product_page_status": 200
     },
     {
