@@ -17,10 +17,10 @@
 <input id="search" type="search" placeholder="Search brand or product">
 <select id="retailer"><option value="">All retailers</option></select>
 <select id="price"><option value="">All price statuses</option><option value="priced">Price found</option><option value="unpriced">No price found</option></select>
-<select id="sort" aria-label="Sort products"><option value="brand">Sort: Brand A–Z</option><option value="brand-desc">Sort: Brand Z–A</option><option value="retailer">Sort: Retailer A–Z</option><option value="price-asc">Sort: Price low–high</option><option value="price-desc">Sort: Price high–low</option><option value="unit-asc">Sort: AED/litre low–high</option><option value="unit-desc">Sort: AED/litre high–low</option><option value="can-asc">Sort: AED/can low–high</option><option value="can-desc">Sort: AED/can high–low</option></select>
+<select id="sort" aria-label="Sort products"><option value="brand">Sort: Brand A–Z</option><option value="brand-desc">Sort: Brand Z–A</option><option value="retailer">Sort: Retailer A–Z</option><option value="price-asc">Sort: Price low–high</option><option value="price-desc">Sort: Price high–low</option><option value="unit-asc">Sort: AED/litre low–high</option><option value="unit-desc">Sort: Product AED/litre high–low</option><option value="can-asc">Sort: Product AED/can low–high</option><option value="can-desc">Sort: Product AED/can high–low</option><option value="delivered-litre-asc">Sort: Delivered AED/litre low–high</option><option value="delivered-litre-desc">Sort: Delivered AED/litre high–low</option><option value="delivered-can-asc">Sort: Delivered AED/can low–high</option><option value="delivered-can-desc">Sort: Delivered AED/can high–low</option></select>
 </div>
 <p id="updated" class="muted small">Loading catalogue…</p>
-<div style="overflow-x:auto"><table><thead><tr><th>Brand</th><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Unit price</th><th>Delivery eligibility</th><th>Availability signal</th><th>Listing</th></tr></thead><tbody id="rows"><tr><td colspan="9">Loading…</td></tr></tbody></table></div>
+<div style="overflow-x:auto"><table><thead><tr><th>Brand</th><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Unit price (product / delivered estimate)</th><th>Delivery eligibility</th><th>Availability signal</th><th>Listing</th></tr></thead><tbody id="rows"><tr><td colspan="9">Loading…</td></tr></tbody></table></div>
 <script>
 let products=[],deliveryRules={};
 const money=v=>v==null?'—':'AED '+Number(v).toFixed(2);
@@ -41,6 +41,20 @@ function unitPrice(p){
  if(price==null||!Number.isFinite(ml)||ml<=0||count==null)return null;
  return {perL:Number(price)/(ml*count/1000),perCan:Number(price)/count,count};
 }
+function deliveredUnitPrice(p){
+ const base=unitPrice(p),rule=deliveryRules[p.retailer];
+ if(!base||!rule||p.page_price_aed==null)return null;
+ const price=Number(p.page_price_aed);
+ if(!Number.isFinite(price)||price<=0)return null;
+ let qty=1;
+ if(rule.minimum_order_aed!=null&&price<Number(rule.minimum_order_aed))qty=Math.ceil(Number(rule.minimum_order_aed)/price);
+ const subtotal=price*qty;
+ let fee=rule.delivery_fee_aed;
+ if(rule.free_delivery_threshold_aed!=null&&subtotal>=Number(rule.free_delivery_threshold_aed))fee=0;
+ if(fee==null)return null;
+ const deliveredPack=(subtotal+Number(fee))/qty;
+ return {perCan:deliveredPack/base.count,perL:deliveredPack/(Number(p.unit_volume_ml)*base.count/1000),quantity:qty};
+}
 function deliveryLabel(p){
  if(p.page_price_aed==null)return 'No price';
  const rule=deliveryRules[p.retailer];
@@ -60,13 +74,15 @@ function render(){
  const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value,sort=document.getElementById('sort').value;
  const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||String(p.page_name||'').toLowerCase().includes(q)||brandOf(p).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
  shown.sort((a,b)=>{
-  const ba=brandOf(a).toLowerCase(),bb=brandOf(b).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL,ca=unitPrice(a)?.perCan,cb=unitPrice(b)?.perCan;
+  const ba=brandOf(a).toLowerCase(),bb=brandOf(b).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL,ca=unitPrice(a)?.perCan,cb=unitPrice(b)?.perCan,da=deliveredUnitPrice(a)?.perL,db=deliveredUnitPrice(b)?.perL,dca=deliveredUnitPrice(a)?.perCan,dcb=deliveredUnitPrice(b)?.perCan;
   if(sort==='brand')return ba.localeCompare(bb)||String(a.name).localeCompare(String(b.name));
   if(sort==='brand-desc')return bb.localeCompare(ba)||String(a.name).localeCompare(String(b.name));
   if(sort==='retailer')return String(a.retailer).localeCompare(String(b.retailer))||ba.localeCompare(bb);
   if(sort==='price-asc'||sort==='price-desc')return (a.page_price_aed==null?1:b.page_price_aed==null?-1:sort==='price-asc'?pa-pb:pb-pa);
   if(sort==='unit-asc'||sort==='unit-desc')return (ua==null?1:ub==null?-1:sort==='unit-asc'?ua-ub:ub-ua);
   if(sort==='can-asc'||sort==='can-desc')return (ca==null?1:cb==null?-1:sort==='can-asc'?ca-cb:cb-ca);
+  if(sort==='delivered-litre-asc'||sort==='delivered-litre-desc')return (da==null?1:db==null?-1:sort==='delivered-litre-asc'?da-db:db-da);
+  if(sort==='delivered-can-asc'||sort==='delivered-can-desc')return (dca==null?1:dcb==null?-1:sort==='delivered-can-asc'?dca-dcb:dcb-dca);
   return 0;
  });
  const body=document.getElementById('rows');body.replaceChildren();
@@ -74,7 +90,7 @@ function render(){
  shown.forEach(p=>{
   const tr=document.createElement('tr'),u=unitPrice(p);
   const packLabel=(p.pack_size?String(p.pack_size)+' cans':'Pack count unknown')+(p.unit_volume_ml?' · '+p.unit_volume_ml+' ml/can':' · volume unknown');
-  const unitLabel=u?'AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can':(p.page_price_aed==null?'—':'Not calculated: pack count or volume unknown');
+  const delivered=deliveredUnitPrice(p);const unitLabel=u?'Product: AED '+u.perL.toFixed(2)+'/L · '+money(u.perCan)+'/can'+(delivered?'\\nDelivered est.: AED '+delivered.perL.toFixed(2)+'/L · '+money(delivered.perCan)+'/can'+(delivered.quantity>1?' ('+delivered.quantity+' packs assumed)':''):'\\nDelivered unit cost unavailable: delivery or pack details unknown'):(p.page_price_aed==null?'—':'Not calculated: pack count or volume unknown');
   const vals=[brandOf(p),p.retailer,(p.page_name||p.name),packLabel,money(p.page_price_aed),unitLabel,deliveryLabel(p),p.availability||'Unconfirmed'];
   vals.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v||'—';if(i===5)td.className='unit';tr.appendChild(td)});
   const link=document.createElement('a');link.href=p.url;link.target='_blank';link.rel='noopener';link.textContent='View';const td=document.createElement('td');td.appendChild(link);tr.appendChild(td);body.appendChild(tr)
