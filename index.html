@@ -17,7 +17,7 @@
 <input id="search" type="search" placeholder="Search brand or product">
 <select id="retailer"><option value="">All retailers</option></select>
 <select id="price"><option value="">All price statuses</option><option value="priced">Price found</option><option value="unpriced">No price found</option></select>
-<select id="sort" aria-label="Sort products"><option value="brand">Sort: Brand A–Z</option><option value="brand-desc">Sort: Brand Z–A</option><option value="retailer">Sort: Retailer A–Z</option><option value="price-asc">Sort: Price low–high</option><option value="price-desc">Sort: Price high–low</option><option value="unit-asc">Sort: AED/litre low–high</option><option value="unit-desc">Sort: AED/litre high–low</option></select>
+<select id="sort" aria-label="Sort products"><option value="brand">Sort: Brand A–Z</option><option value="brand-desc">Sort: Brand Z–A</option><option value="retailer">Sort: Retailer A–Z</option><option value="price-asc">Sort: Price low–high</option><option value="price-desc">Sort: Price high–low</option><option value="unit-asc">Sort: AED/litre low–high</option><option value="unit-desc">Sort: AED/litre high–low</option><option value="can-asc">Sort: AED/can low–high</option><option value="can-desc">Sort: AED/can high–low</option></select>
 </div>
 <p id="updated" class="muted small">Loading catalogue…</p>
 <div style="overflow-x:auto"><table><thead><tr><th>Brand</th><th>Retailer</th><th>Product</th><th>Pack / size</th><th>Price candidate</th><th>Unit price</th><th>Availability signal</th><th>Listing</th></tr></thead><tbody id="rows"><tr><td colspan="8">Loading…</td></tr></tbody></table></div>
@@ -46,12 +46,13 @@ function render(){
  const q=document.getElementById('search').value.toLowerCase(),ret=document.getElementById('retailer').value,ps=document.getElementById('price').value,sort=document.getElementById('sort').value;
  const shown=products.filter(p=>(!q||String(p.name||'').toLowerCase().includes(q)||brandOf(p).toLowerCase().includes(q))&&(!ret||p.retailer===ret)&&(!ps||(ps==='priced'?p.page_price_aed!=null:p.page_price_aed==null)));
  shown.sort((a,b)=>{
-  const ba=brandOf(a).toLowerCase(),bb=brandOf(b).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL;
+  const ba=brandOf(a).toLowerCase(),bb=brandOf(b).toLowerCase(),pa=Number(a.page_price_aed),pb=Number(b.page_price_aed),ua=unitPrice(a)?.perL,ub=unitPrice(b)?.perL,ca=unitPrice(a)?.perCan,cb=unitPrice(b)?.perCan;
   if(sort==='brand')return ba.localeCompare(bb)||String(a.name).localeCompare(String(b.name));
   if(sort==='brand-desc')return bb.localeCompare(ba)||String(a.name).localeCompare(String(b.name));
   if(sort==='retailer')return String(a.retailer).localeCompare(String(b.retailer))||ba.localeCompare(bb);
   if(sort==='price-asc'||sort==='price-desc')return (a.page_price_aed==null?1:b.page_price_aed==null?-1:sort==='price-asc'?pa-pb:pb-pa);
   if(sort==='unit-asc'||sort==='unit-desc')return (ua==null?1:ub==null?-1:sort==='unit-asc'?ua-ub:ub-ua);
+  if(sort==='can-asc'||sort==='can-desc')return (ca==null?1:cb==null?-1:sort==='can-asc'?ca-cb:cb-ca);
   return 0;
  });
  const body=document.getElementById('rows');body.replaceChildren();
