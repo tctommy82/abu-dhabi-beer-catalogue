@@ -25,9 +25,9 @@ AGE_GATE = re.compile(r"website requires you to be 21|please verify your age to 
 
 
 def is_can_product(name: str | None, packaging_evidence: str | None = None) -> bool:
-    if NON_BEER_PRODUCT.search(name or ""):
-        return False
     evidence = " ".join(part for part in (name or "", packaging_evidence or "") if part).lower()
+    if NON_BEER_PRODUCT.search(evidence):
+        return False
     return not BOTTLE_PACKAGING.search(evidence) and bool(CAN_PACKAGING.search(evidence))
 
 
