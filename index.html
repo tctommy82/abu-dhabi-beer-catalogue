@@ -47,7 +47,8 @@ function deliveredUnitPrice(p){
  const price=Number(p.page_price_aed);
  if(!Number.isFinite(price)||price<=0)return null;
  let qty=1;
- if(rule.minimum_order_aed!=null&&price<Number(rule.minimum_order_aed))qty=Math.ceil(Number(rule.minimum_order_aed)/price);
+ const target=rule.minimum_order_aed!=null?Number(rule.minimum_order_aed):(rule.delivery_fee_aed==null&&rule.free_delivery_threshold_aed!=null?Number(rule.free_delivery_threshold_aed):null);
+ if(target!=null&&price<target)qty=Math.ceil(target/price);
  const subtotal=price*qty;
  let fee=rule.delivery_fee_aed;
  if(rule.free_delivery_threshold_aed!=null&&subtotal>=Number(rule.free_delivery_threshold_aed))fee=0;
@@ -64,6 +65,10 @@ function deliveryLabel(p){
   const qty=Math.ceil(Number(rule.minimum_order_aed)/price),basket=qty*price;
   if(rule.free_delivery_threshold_aed!=null&&basket>=Number(rule.free_delivery_threshold_aed))return qty+' packs (AED '+basket.toFixed(2)+') reach minimum; free delivery';
   return 'Needs '+qty+' packs to reach AED '+Number(rule.minimum_order_aed).toFixed(2)+' minimum';
+ }
+ if(rule.delivery_fee_aed==null&&rule.free_delivery_threshold_aed!=null&&price<Number(rule.free_delivery_threshold_aed)){
+  const qty=Math.ceil(Number(rule.free_delivery_threshold_aed)/price),basket=qty*price;
+  return qty+' packs (AED '+basket.toFixed(2)+') reach free-delivery threshold; fee below threshold unknown';
  }
  let fee=rule.delivery_fee_aed;
  if(rule.free_delivery_threshold_aed!=null&&price>=Number(rule.free_delivery_threshold_aed))fee=0;
