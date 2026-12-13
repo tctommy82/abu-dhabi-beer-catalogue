@@ -21,7 +21,7 @@ PRICE = re.compile(r"(?:AED|د\.إ\.?|دإ)?\s*([0-9][0-9,]*(?:\.[0-9]{1,2})?)",
 CAN_PACKAGING = re.compile(r"\b(?:cans?|tins?)\b", re.I)
 BOTTLE_PACKAGING = re.compile(r"\b(?:glass\s+)?bottles?\b|\b(?:btl|bottling)\b", re.I)
 NON_BEER_PRODUCT = re.compile(r"\b(?:cider|hard seltzer|ready[- ]to[- ]drink|rtd)\b", re.I)
-AGE_GATE = re.compile(r"must be 21(?:[+]| and above)|requires? you to be 21|over 21 to enter|age verification|age-confirmation|confirm.*21", re.I)
+AGE_GATE = re.compile(r"website requires you to be 21|please verify your age to view|verify your age to continue|must be 21\+ years as per UAE law to view|kindly confirm if you are 21\+ years of age|confirm if you are 21\+|over 21 to enter", re.I)
 
 
 def is_can_product(name: str | None, packaging_evidence: str | None = None) -> bool:
@@ -342,7 +342,7 @@ def enrich_product(session: requests.Session, item: dict) -> dict:
                 result["brand"] = first.group(1).rstrip(".,")
                 result["brand_source"] = "name_guess"
         # An age-confirmation interstitial is not an out-of-stock product page.
-        if re.search(r"must be 21\+|confirm.*21|age verification", page_text, re.I):
+        if AGE_GATE.search(page_text):
             result["availability"] = "age_gate"
             result["price_status"] = "blocked_age_gate"
         result["product_page_status"] = response.status_code
