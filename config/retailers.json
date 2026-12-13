@@ -134,12 +134,12 @@
       "delivery_fee_aed": 15,
       "free_delivery_threshold_aed": null,
       "minimum_order_aed": null,
-      "delivery_policy_notes": "Published Abu Dhabi standard delivery fee AED 15 (90–120 min); express AED 25 (15–45 min). Abu Dhabi minimum and free-delivery threshold are not published. Al Reem coverage must be confirmed using the delivery address; use standard fee for comparison and do not assume express.",
+      "delivery_policy_notes": "The public beer collection returned an age-confirmation interstitial; the crawler skips this source and does not access product data. Published Abu Dhabi standard delivery fee AED 15 (90–120 min); express AED 25 (15–45 min). Abu Dhabi minimum/free-delivery threshold and exact Al Reem coverage remain unverified.",
       "products": [],
       "catalogue_urls": [
         "https://royalspirit.ae/collections/beer"
       ],
-      "age_gate_required": false
+      "age_gate_required": true
     },
     {
       "name": "House of Grapes",
