@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:44:53.785173+00:00",
+  "generated_at": "2026-12-13T21:51:38.687994+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -41,8 +41,8 @@
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "delivery_fee_aed": null,
       "free_delivery_threshold_aed": 200,
-      "minimum_order_aed": 200,
-      "delivery_policy_notes": "Abu Dhabi beverage-delivery service lists Al Reem Island among covered communities. Public listings state standard delivery free for orders at/above AED 200; express delivery AED 15 in selected areas. Confirm address and applicable minimum/fee at checkout; fee below threshold is not assumed free."
+      "minimum_order_aed": null,
+      "delivery_policy_notes": "Abu Dhabi beverage-delivery service lists Al Reem Island among covered communities. Public listings state standard delivery is free for orders at/above AED 200; express delivery AED 15 in selected areas. This is a free-delivery threshold, not a confirmed minimum order. Confirm address and any fee below threshold at checkout; fee below threshold is not assumed free."
     },
     {
       "retailer": "Grapes & Hops",
@@ -56,7 +56,7 @@
       "delivery_fee_aed": 15,
       "free_delivery_threshold_aed": null,
       "minimum_order_aed": null,
-      "delivery_policy_notes": "Published Abu Dhabi standard delivery fee AED 15 (90–120 min); express AED 25 (15–45 min). Abu Dhabi minimum and free-delivery threshold are not published. Al Reem coverage must be confirmed using the delivery address; use standard fee for comparison and do not assume express."
+      "delivery_policy_notes": "The public beer collection returned an age-confirmation interstitial; the crawler skips this source and does not access product data. Published Abu Dhabi standard delivery fee AED 15 (90–120 min); express AED 25 (15–45 min). Abu Dhabi minimum/free-delivery threshold and exact Al Reem coverage remain unverified."
     },
     {
       "retailer": "House of Grapes",
@@ -414,10 +414,10 @@
       "page_results": [
         {
           "url": "https://royalspirit.ae/collections/beer",
-          "status": 200,
-          "title": "Fast Beer Delivery in Abu Dhabi | Order Beer Now",
+          "status": null,
+          "title": null,
           "products_discovered": 0,
-          "error": "age_gate_interstitial; product data not accessed"
+          "error": "age_gate_required; source not accessed"
         }
       ]
     },
@@ -457,7 +457,7 @@
       "page_price_aed": 9.0,
       "price_status": "extracted",
       "price_source": "jsonld_offer",
-      "pack_size": null,
+      "pack_size": 6,
       "unit_volume_ml": null,
       "page_name": "Beck's German Pilsner Can",
       "brand": "Brauerei Beck",
@@ -495,7 +495,7 @@
       "page_price_aed": 11.0,
       "price_status": "extracted",
       "price_source": "jsonld_offer",
-      "pack_size": null,
+      "pack_size": 6,
       "unit_volume_ml": 473,
       "page_name": "Budweiser American Lager 473ml Can",
       "brand": "Budweiser",
@@ -514,7 +514,7 @@
       "page_price_aed": 8.0,
       "price_status": "extracted",
       "price_source": "jsonld_offer",
-      "pack_size": null,
+      "pack_size": 6,
       "unit_volume_ml": null,
       "page_name": "Budweiser American Lager Can",
       "brand": "Budweiser",
@@ -553,7 +553,7 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 500,
       "page_name": "Cheetah Extra Strong 8% Beer Can",
       "brand": "A&B Vietnam Investment JSC",
       "brand_source": "product_metadata",
@@ -572,7 +572,7 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 500,
       "page_name": "Lion Strong 8.8% Beer Can",
       "brand": "Lion Brewery Ceylon",
       "brand_source": "product_metadata",
@@ -1598,7 +1598,9 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 490,
+      "brand": "https",
+      "brand_source": "name_guess",
       "product_page_status": 200
     },
     {
@@ -1614,7 +1616,9 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 500,
+      "brand": "https",
+      "brand_source": "name_guess",
       "product_page_status": 200
     },
     {
@@ -1630,7 +1634,9 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 500,
+      "brand": "https",
+      "brand_source": "name_guess",
       "product_page_status": 200
     },
     {
@@ -1646,7 +1652,9 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 330,
+      "brand": "https",
+      "brand_source": "name_guess",
       "product_page_status": 200
     },
     {
@@ -1662,7 +1670,9 @@
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
+      "unit_volume_ml": 500,
+      "brand": "https",
+      "brand_source": "name_guess",
       "product_page_status": 200
     },
     {
