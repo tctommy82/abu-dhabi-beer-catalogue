@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:51:38.687994+00:00",
+  "generated_at": "2026-12-14T03:37:10.991524+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -644,7 +644,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=5",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 159.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
