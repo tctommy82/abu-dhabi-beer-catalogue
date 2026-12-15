@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:37:10.991524+00:00",
+  "generated_at": "2026-12-15T03:38:19.235140+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -122,28 +122,28 @@
           "url": "https://highspiritsuae.com/beers.html?p=2",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 8,
+          "products_discovered": 9,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=4",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 7,
+          "products_discovered": 6,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=5",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 9,
+          "products_discovered": 10,
           "error": null
         },
         {
@@ -164,14 +164,14 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=2",
           "status": 200,
           "title": "Beer Collection",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beer-collection.html?p=3",
           "status": 200,
           "title": "Beer Collection",
-          "products_discovered": 8,
+          "products_discovered": 9,
           "error": null
         },
         {
@@ -192,13 +192,13 @@
         "https://online.windmillgt.com/product-category/beers/strong-beer/"
       ],
       "pages_checked": 4,
-      "products_discovered": 19,
+      "products_discovered": 18,
       "page_results": [
         {
           "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
           "status": 200,
           "title": "LAGER/PILSNER Archives | Windmill Cellar",
-          "products_discovered": 12,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -231,13 +231,13 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 9,
+      "products_discovered": 8,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -285,7 +285,7 @@
         "https://www.spinneysauh.com/product/godfather-super-8-strong-cans-24-x-50cl-41239"
       ],
       "pages_checked": 14,
-      "products_discovered": 24,
+      "products_discovered": 23,
       "page_results": [
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
@@ -312,7 +312,7 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type/craft",
           "status": 200,
           "title": "Spinneys Home Delivery - Buy Alcohol in Abu Dhabi - Liquor Legal Home Delivery in Abu Dhabi and Across UAE",
-          "products_discovered": 3,
+          "products_discovered": 2,
           "error": null
         },
         {
@@ -440,30 +440,11 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 108,
-    "prices_extracted": 90,
+    "pages_attempted": 105,
+    "prices_extracted": 87,
     "pages_with_errors": 0
   },
   "products": [
-    {
-      "name": "Beck's German Pilsner Can",
-      "url": "https://citydrinks.com/p/beck-s-can-6-pack-731",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 9.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": 6,
-      "unit_volume_ml": null,
-      "page_name": "Beck's German Pilsner Can",
-      "brand": "Brauerei Beck",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
     {
       "name": "Beck's German Pilsner Can (330ml)",
       "url": "https://citydrinks.com/p/beck-s-german-pilsner-can-330ml-8073",
@@ -644,7 +625,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=5",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 159.0,
+      "page_price_aed": 189.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1268,7 +1249,7 @@
       "price_aed": "33",
       "packaging_evidence": "Rye River Out of Stock Rye River Hopdrops Citra Extra Pale Can 33cl Special Price 99.00 Regular Price 115.00 Incl. All Taxes & VAT 330ml Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": null,
@@ -1461,7 +1442,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 165.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1625,12 +1606,12 @@
       "name": null,
       "url": "https://www.hofgrapes.com/product/red-horse-can-500ml-x24/",
       "price_aed": "500",
-      "packaging_evidence": "Sale! RED HORSE CAN 500ml (24-Pack) 120.00 Original price was:  120.00. 105.00 Current price is:  105.00. Add to cart Details",
+      "packaging_evidence": "RED HORSE CAN 500ml (24-Pack) 120.00 Add to cart Details",
       "availability": "availability_uncertain",
       "source_page": "https://www.hofgrapes.com/product-category/beer/",
       "extraction": "product_card",
       "retailer": "House of Grapes",
-      "page_price_aed": 105.0,
+      "page_price_aed": 120.0,
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
@@ -1733,25 +1714,6 @@
       "product_page_status": 200
     },
     {
-      "name": "Best Seller United Kingdom BrewDog Punk IPA Can 12 x 33CL AED 180.00",
-      "url": "https://www.spinneysauh.com/product/brewdog-punk-ipa-can-12-x-33cl-27340",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "out_of_stock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type/craft",
-      "extraction": "product_link",
-      "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
-      "page_price_aed": 180.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": 12,
-      "unit_volume_ml": 330,
-      "page_name": "BrewDog Punk IPA Can 12 x 33CL",
-      "brand": "BrewDog",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
       "name": "BrewDog Black Heart Can 10 x 44cl",
       "url": "https://www.spinneysauh.com/product/brewdog-black-heart-can-10-x-44cl-46089",
       "packaging_evidence": "Forget everything you know about stout. And forget having to go to Dublin to get a good pint of it. There’s a new stout in town, and it’s demanding your attention. Chocolate and extra dark crystal malts give layers of roasted, toasted coffee and cocoa, with a hint of caramel coming through. Classic stout, brewed in and for this century. Old dog, new tricks.",
@@ -1828,7 +1790,7 @@
       "product_page_status": 200
     },
     {
-      "name": "Monthly Offer Denmark Carlsberg Can 24 x 50CL AED 175.00 AED 155.00 11% Off",
+      "name": "Monthly Offer Denmark Carlsberg Can 24 x 50CL Last 5 items AED 175.00 AED 155.00 11% Off",
       "url": "https://www.spinneysauh.com/product/carlsberg-can-24-x-50cl-7221",
       "price_aed": null,
       "packaging_evidence": "",
@@ -2075,7 +2037,7 @@
       "product_page_status": 200
     },
     {
-      "name": "Our Pick United Arab Emirates ORYX PILSNER CANS 12X33CL AED 135.00",
+      "name": "Our Pick United Arab Emirates ORYX PILSNER CANS 12X33CL Last 5 items AED 135.00",
       "url": "https://www.spinneysauh.com/product/oryx-pilsner-cans-12x33cl-48986",
       "price_aed": null,
       "packaging_evidence": "",
@@ -2382,12 +2344,12 @@
       "name": "Tsingtao Beer Can 24X33Cl",
       "url": "https://online.windmillgt.com/product/tsingtao-beer-can-33cl/",
       "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 33CL Tsingtao Beer Can 24X33Cl 95.00 - Tsingtao Beer Can 24X33Cl quantity + Add to cart Buy Now",
+      "packaging_evidence": "Case / 24 x 33CL Tsingtao Beer Can 24X33Cl 105.00 - Tsingtao Beer Can 24X33Cl quantity + Add to cart Buy Now",
       "availability": "availability_uncertain",
       "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": 95.0,
+      "page_price_aed": 105.0,
       "price_status": "extracted",
       "price_source": "selector:p.price .amount",
       "pack_size": 24,
@@ -2420,12 +2382,12 @@
       "name": "Tsingtao Strong Beer Can 24X50Cl",
       "url": "https://online.windmillgt.com/product/tsingtao-strong-beer-can-24x50cl/",
       "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 50CL Tsingtao Strong Beer Can 24X50Cl 100.00 - Tsingtao Strong Beer Can 24X50Cl quantity + Add to cart Buy Now",
+      "packaging_evidence": "Case / 24 x 50CL Tsingtao Strong Beer Can 24X50Cl 95.00 - Tsingtao Strong Beer Can 24X50Cl quantity + Add to cart Buy Now",
       "availability": "availability_uncertain",
       "source_page": "https://online.windmillgt.com/product-category/beers/strong-beer/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": 100.0,
+      "page_price_aed": 95.0,
       "price_status": "extracted",
       "price_source": "selector:p.price .amount",
       "pack_size": 24,
@@ -2447,25 +2409,6 @@
       "page_price_aed": 145.0,
       "price_status": "extracted",
       "price_source": "selector:p.price .amount",
-      "pack_size": null,
-      "unit_volume_ml": 500,
-      "page_name": "Warsteiner Premium Beer Can 50Cl",
-      "brand": "Warsteiner",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Warsteiner Premium Beer Can 50Cl",
-      "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
-      "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 50CL Warsteiner Premium Beer Can 50Cl 145.00 - Warsteiner Premium Beer Can 50Cl quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
-      "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
-      "extraction": "product_card",
-      "retailer": "Windmill Cellar",
-      "page_price_aed": 155.0,
-      "price_status": "extracted",
-      "price_source": "selector:.price ins .woocommerce-Price-amount",
       "pack_size": null,
       "unit_volume_ml": 500,
       "page_name": "Warsteiner Premium Beer Can 50Cl",
