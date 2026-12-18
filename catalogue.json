@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:43:45.848900+00:00",
+  "generated_at": "2026-12-18T02:44:20.169171+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -122,14 +122,14 @@
           "url": "https://highspiritsuae.com/beers.html?p=2",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -157,14 +157,14 @@
           "url": "https://highspiritsuae.com/beer-collection.html",
           "status": 200,
           "title": "Beer Collection",
-          "products_discovered": 11,
+          "products_discovered": 10,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beer-collection.html?p=2",
           "status": 200,
           "title": "Beer Collection",
-          "products_discovered": 11,
+          "products_discovered": 12,
           "error": null
         },
         {
@@ -192,13 +192,13 @@
         "https://online.windmillgt.com/product-category/beers/strong-beer/"
       ],
       "pages_checked": 4,
-      "products_discovered": 19,
+      "products_discovered": 20,
       "page_results": [
         {
           "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
           "status": 200,
           "title": "LAGER/PILSNER Archives | Windmill Cellar",
-          "products_discovered": 12,
+          "products_discovered": 13,
           "error": null
         },
         {
@@ -231,13 +231,13 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 7,
+      "products_discovered": 8,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 7,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -291,14 +291,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 14,
+          "products_discovered": 15,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -312,14 +312,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/all",
           "status": 200,
           "title": "See All Beer in Abu Dhabi | Spinneys Abu Dhabi",
-          "products_discovered": 14,
+          "products_discovered": 15,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/all?page=2",
           "status": 200,
           "title": "See All Beer in Abu Dhabi - Page 2 | Spinneys Abu Dhabi",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -489,8 +489,8 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 109,
-    "prices_extracted": 95,
+    "pages_attempted": 111,
+    "prices_extracted": 97,
     "pages_with_errors": 0
   },
   "products": [
@@ -624,6 +624,25 @@
       "unit_volume_ml": null,
       "page_name": "TAG Premium Strong Beer Can",
       "brand": "Khemani Group",
+      "brand_source": "product_metadata",
+      "product_page_status": 200
+    },
+    {
+      "name": "Thunderbolt 8% Strong Beer Can",
+      "url": "https://citydrinks.com/p/thunderbolt-can-7080",
+      "price_aed": null,
+      "packaging_evidence": "",
+      "availability": "availability_uncertain",
+      "source_page": "https://citydrinks.com/c/beer-18",
+      "extraction": "product_link",
+      "retailer": "CityDrinks",
+      "page_price_aed": 7.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "page_name": "Thunderbolt 8% Strong Beer Can",
+      "brand": "Inbrew Beverages",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -997,7 +1016,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 135.0,
+      "page_price_aed": 115.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1336,7 +1355,7 @@
       "price_aed": "33",
       "packaging_evidence": "San Miguel In Stock San Miguel Pale Pilsner Can 33cl Special Price 85.00 Regular Price 125.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 85.0,
@@ -1939,7 +1958,7 @@
       "url": "https://www.spinneysauh.com/product/heineken-can-24-x-33cl-024824",
       "packaging_evidence": "",
       "price_aed": "150.00",
-      "availability": "out_of_stock",
+      "availability": "https://schema.org/InStock",
       "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/top-brands/heineken",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
@@ -2235,6 +2254,25 @@
       "unit_volume_ml": 500,
       "page_name": "Haywards 5000 Super Strong Beer Can 50Cl",
       "brand": "Haywards",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Heineken Beer 24X33Cl Can",
+      "url": "https://online.windmillgt.com/product/heineken-premium-lager-beer-24-pack-33cl-cans/",
+      "price_aed": "24",
+      "packaging_evidence": "Case / 24 x 33CL Heineken Beer 24X33Cl Can 135.00 - Heineken Beer 24X33Cl Can quantity + Add to cart Buy Now",
+      "availability": "availability_uncertain",
+      "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
+      "extraction": "product_card",
+      "retailer": "Windmill Cellar",
+      "page_price_aed": 135.0,
+      "price_status": "extracted",
+      "price_source": "selector:p.price .amount",
+      "pack_size": 24,
+      "unit_volume_ml": 330,
+      "page_name": "Heineken Beer 24X33Cl Can",
+      "brand": "Heineken",
       "brand_source": "name_guess",
       "product_page_status": 200
     },
