@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:41:07.240243+00:00",
+  "generated_at": "2026-12-20T02:38:54.843391+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -115,21 +115,21 @@
           "url": "https://highspiritsuae.com/beers.html",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 17,
+          "products_discovered": 18,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=2",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -143,7 +143,7 @@
           "url": "https://highspiritsuae.com/beers.html?p=5",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
@@ -157,14 +157,14 @@
           "url": "https://highspiritsuae.com/beer-collection.html",
           "status": 200,
           "title": "Beer Collection",
-          "products_discovered": 10,
+          "products_discovered": 11,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beer-collection.html?p=2",
           "status": 200,
           "title": "Beer Collection",
-          "products_discovered": 12,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -192,13 +192,13 @@
         "https://online.windmillgt.com/product-category/beers/strong-beer/"
       ],
       "pages_checked": 4,
-      "products_discovered": 20,
+      "products_discovered": 21,
       "page_results": [
         {
           "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
           "status": 200,
           "title": "LAGER/PILSNER Archives | Windmill Cellar",
-          "products_discovered": 13,
+          "products_discovered": 14,
           "error": null
         },
         {
@@ -231,7 +231,7 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 8,
+      "products_discovered": 9,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
@@ -244,7 +244,7 @@
           "url": "https://citydrinks.com/c/beers-1913",
           "status": 200,
           "title": "CityDrinks",
-          "products_discovered": 2,
+          "products_discovered": 3,
           "error": null
         }
       ]
@@ -368,14 +368,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match | Spinneys AUH",
-          "products_discovered": 15,
+          "products_discovered": 14,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 2 | Spinneys AUH",
-          "products_discovered": 7,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -489,9 +489,9 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 111,
+    "pages_attempted": 113,
     "prices_extracted": 97,
-    "pages_with_errors": 0
+    "pages_with_errors": 2
   },
   "products": [
     {
@@ -548,6 +548,25 @@
       "unit_volume_ml": 500,
       "page_name": "Cheetah Extra Strong 8% Beer Can",
       "brand": "A&B Vietnam Investment JSC",
+      "brand_source": "product_metadata",
+      "product_page_status": 200
+    },
+    {
+      "name": "Heineken Beer 500ml Can",
+      "url": "https://citydrinks.com/p/heineken-can-6-pack-891",
+      "price_aed": null,
+      "packaging_evidence": "",
+      "availability": "availability_uncertain",
+      "source_page": "https://citydrinks.com/c/beer-18",
+      "extraction": "product_link",
+      "retailer": "CityDrinks",
+      "page_price_aed": 9.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": 6,
+      "unit_volume_ml": 500,
+      "page_name": "Heineken Beer 500ml Can",
+      "brand": "Heineken",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -609,6 +628,25 @@
       "product_page_status": 200
     },
     {
+      "name": "Prime Time Pear Fruit Lager Can",
+      "url": "https://citydrinks.com/p/prime-time-pear-lager-can-7148",
+      "price_aed": null,
+      "packaging_evidence": "",
+      "availability": "availability_uncertain",
+      "source_page": "https://citydrinks.com/c/beers-1913",
+      "extraction": "product_link",
+      "retailer": "CityDrinks",
+      "page_price_aed": 20.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "page_name": "Prime Time Pear Fruit Lager Can",
+      "brand": "The Innovative Brewing Company Ltd",
+      "brand_source": "product_metadata",
+      "product_page_status": 200
+    },
+    {
       "name": "TAG Premium Strong Beer Can",
       "url": "https://citydrinks.com/p/tag-premium-strong-beer-can-7077",
       "price_aed": null,
@@ -628,25 +666,6 @@
       "product_page_status": 200
     },
     {
-      "name": "Thunderbolt 8% Strong Beer Can",
-      "url": "https://citydrinks.com/p/thunderbolt-can-7080",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 7.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": null,
-      "unit_volume_ml": null,
-      "page_name": "Thunderbolt 8% Strong Beer Can",
-      "brand": "Inbrew Beverages",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
       "name": "Amstel Can 33cl",
       "url": "https://highspiritsuae.com/amstel-can-33cl.html",
       "price_aed": "33",
@@ -655,7 +674,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=5",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 189.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -669,14 +688,14 @@
       "name": "Amstel Can 50cl",
       "url": "https://highspiritsuae.com/amstel-can-50cl.html",
       "price_aed": "50",
-      "packaging_evidence": "Amstel Out of Stock Amstel Can 50cl Special Price 145.00 Regular Price 179.00 Incl. All Taxes & VAT 500ml 4.1% Add to Cart",
+      "packaging_evidence": "Amstel In Stock Amstel Can 50cl Special Price 145.00 Regular Price 179.00 Incl. All Taxes & VAT 500ml 4.1% − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=5",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 145.0,
       "price_status": "extracted",
-      "price_source": "selector:[data-price-amount]",
+      "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
       "unit_volume_ml": 500,
       "page_name": "Amstel Can 50cl",
@@ -693,7 +712,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=6",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 189.0,
+      "page_price_aed": 115.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1011,14 +1030,14 @@
       "name": "Heineken Can 50cl",
       "url": "https://highspiritsuae.com/heineken-can-50cl-31034-2306.html",
       "price_aed": "50",
-      "packaging_evidence": "Heineken Out of Stock Heineken Can 50cl Special Price 139.00 Regular Price 175.00 Incl. All Taxes & VAT 500ml 5% Add to Cart",
+      "packaging_evidence": "Heineken In Stock Heineken Can 50cl Special Price 139.00 Regular Price 175.00 Incl. All Taxes & VAT 500ml 5% − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
+      "source_page": "https://highspiritsuae.com/beer-collection.html",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 139.0,
       "price_status": "extracted",
-      "price_source": "selector:[data-price-amount]",
+      "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
       "unit_volume_ml": 500,
       "page_name": "Heineken Can 50cl",
@@ -1491,7 +1510,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 165.0,
+      "page_price_aed": 115.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1548,7 +1567,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 85.0,
+      "page_price_aed": 125.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -2300,19 +2319,16 @@
       "url": "https://online.windmillgt.com/product/kingfisher-strong-beer-can-50cl-hc/",
       "price_aed": "12",
       "packaging_evidence": "Half Case / 12 X 50 CL Kingfisher Strong Beer Can 12X50Cl (Hc) 65.00 - Kingfisher Strong Beer Can 12X50Cl (Hc) quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
+      "availability": null,
       "source_page": "https://online.windmillgt.com/product-category/beers/strong-beer/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": 65.0,
-      "price_status": "extracted",
-      "price_source": "selector:p.price .amount",
-      "pack_size": 12,
-      "unit_volume_ml": 500,
-      "page_name": "Kingfisher Strong Beer Can 12X50Cl (Hc)",
-      "brand": "Kingfisher",
-      "brand_source": "name_guess",
-      "product_page_status": 200
+      "page_price_aed": null,
+      "price_status": "page_error",
+      "price_source": null,
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "product_page_error": "ReadTimeout: HTTPSConnectionPool(host='online.windmillgt.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Kingfisher Strong Beer Can 24X50Cl",
@@ -2471,19 +2487,16 @@
       "url": "https://online.windmillgt.com/product/singha-lager-beer-49cl-cans/",
       "price_aed": "12",
       "packaging_evidence": "Case / 12 x 49CL Singha Lager Beer 12X49Cl Cans 80.00 - Singha Lager Beer 12X49Cl Cans quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
+      "availability": null,
       "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": 80.0,
-      "price_status": "extracted",
-      "price_source": "selector:p.price .amount",
-      "pack_size": 12,
-      "unit_volume_ml": 490,
-      "page_name": "Singha Lager Beer 12X49Cl Cans",
-      "brand": "Singha",
-      "brand_source": "name_guess",
-      "product_page_status": 200
+      "page_price_aed": null,
+      "price_status": "page_error",
+      "price_source": null,
+      "pack_size": null,
+      "unit_volume_ml": null,
+      "product_page_error": "SSLError: HTTPSConnectionPool(host='online.windmillgt.com', port=443): Max retries exceeded with url: /product/singha-lager-beer-49cl-cans/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     {
       "name": "Singha Lager Beer Can 33Cl",
@@ -2573,6 +2586,25 @@
       "page_price_aed": 145.0,
       "price_status": "extracted",
       "price_source": "selector:p.price .amount",
+      "pack_size": null,
+      "unit_volume_ml": 500,
+      "page_name": "Warsteiner Premium Beer Can 50Cl",
+      "brand": "Warsteiner",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Warsteiner Premium Beer Can 50Cl",
+      "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
+      "price_aed": "24",
+      "packaging_evidence": "Case / 24 x 50CL Warsteiner Premium Beer Can 50Cl 145.00 - Warsteiner Premium Beer Can 50Cl quantity + Add to cart Buy Now",
+      "availability": "availability_uncertain",
+      "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
+      "extraction": "product_card",
+      "retailer": "Windmill Cellar",
+      "page_price_aed": 155.0,
+      "price_status": "extracted",
+      "price_source": "selector:.price ins .woocommerce-Price-amount",
       "pack_size": null,
       "unit_volume_ml": 500,
       "page_name": "Warsteiner Premium Beer Can 50Cl",
