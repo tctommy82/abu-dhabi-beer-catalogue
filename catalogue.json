@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:38:54.843391+00:00",
+  "generated_at": "2026-12-21T02:52:29.314004+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -192,7 +192,7 @@
         "https://online.windmillgt.com/product-category/beers/strong-beer/"
       ],
       "pages_checked": 4,
-      "products_discovered": 21,
+      "products_discovered": 18,
       "page_results": [
         {
           "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
@@ -205,7 +205,7 @@
           "url": "https://online.windmillgt.com/product-category/beers/light-beer/",
           "status": 200,
           "title": "LIGHT BEER Archives | Windmill Cellar",
-          "products_discovered": 3,
+          "products_discovered": 1,
           "error": null
         },
         {
@@ -219,7 +219,7 @@
           "url": "https://online.windmillgt.com/product-category/beers/strong-beer/",
           "status": 200,
           "title": "STRONG BEER Archives | Windmill Cellar",
-          "products_discovered": 8,
+          "products_discovered": 7,
           "error": null
         }
       ]
@@ -291,14 +291,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 14,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 9,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -312,14 +312,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 14,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 9,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -489,9 +489,9 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 113,
+    "pages_attempted": 110,
     "prices_extracted": 97,
-    "pages_with_errors": 2
+    "pages_with_errors": 0
   },
   "products": [
     {
@@ -674,7 +674,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=5",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 189.0,
+      "page_price_aed": 115.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1510,7 +1510,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 185.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1730,8 +1730,8 @@
       "url": "https://www.spinneysauh.com/product/amstel-can-24-x-50cl-02501",
       "packaging_evidence": "",
       "price_aed": "130.00",
-      "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+      "availability": "out_of_stock",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 130.0,
@@ -1959,7 +1959,7 @@
       "packaging_evidence": "",
       "price_aed": "100.00",
       "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 100.0,
@@ -2224,8 +2224,8 @@
       "url": "https://www.spinneysauh.com/product/tiger-can-24-x-33cl-0254",
       "packaging_evidence": "",
       "price_aed": "140.00",
-      "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+      "availability": "out_of_stock",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 140.0,
@@ -2243,7 +2243,7 @@
       "url": "https://online.windmillgt.com/product/carlsberg-beer-50cl-can/",
       "price_aed": "24",
       "packaging_evidence": "Case / 24 x 50CL Carlsberg Beer Can 50Cl 125.00 - Carlsberg Beer Can 50Cl quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
+      "availability": "out_of_stock",
       "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
@@ -2319,16 +2319,19 @@
       "url": "https://online.windmillgt.com/product/kingfisher-strong-beer-can-50cl-hc/",
       "price_aed": "12",
       "packaging_evidence": "Half Case / 12 X 50 CL Kingfisher Strong Beer Can 12X50Cl (Hc) 65.00 - Kingfisher Strong Beer Can 12X50Cl (Hc) quantity + Add to cart Buy Now",
-      "availability": null,
+      "availability": "availability_uncertain",
       "source_page": "https://online.windmillgt.com/product-category/beers/strong-beer/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": null,
-      "price_status": "page_error",
-      "price_source": null,
-      "pack_size": null,
-      "unit_volume_ml": null,
-      "product_page_error": "ReadTimeout: HTTPSConnectionPool(host='online.windmillgt.com', port=443): Read timed out. (read timeout=25)"
+      "page_price_aed": 65.0,
+      "price_status": "extracted",
+      "price_source": "selector:p.price .amount",
+      "pack_size": 12,
+      "unit_volume_ml": 500,
+      "page_name": "Kingfisher Strong Beer Can 12X50Cl (Hc)",
+      "brand": "Kingfisher",
+      "brand_source": "name_guess",
+      "product_page_status": 200
     },
     {
       "name": "Kingfisher Strong Beer Can 24X50Cl",
@@ -2407,44 +2410,6 @@
       "product_page_status": 200
     },
     {
-      "name": "San Miguel Light Can 24X33Cl",
-      "url": "https://online.windmillgt.com/product/san-miguel-light-beer-cans-33cl/",
-      "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 33CL San Miguel Light Can 24X33Cl 105.00 - San Miguel Light Can 24X33Cl quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
-      "source_page": "https://online.windmillgt.com/product-category/beers/light-beer/",
-      "extraction": "product_card",
-      "retailer": "Windmill Cellar",
-      "page_price_aed": 105.0,
-      "price_status": "extracted",
-      "price_source": "selector:p.price .amount",
-      "pack_size": 24,
-      "unit_volume_ml": 330,
-      "page_name": "San Miguel Light Can 24X33Cl",
-      "brand": "San",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "San Miguel Light Can 24X33Cl",
-      "url": "https://online.windmillgt.com/product-category/beers/light-beer/",
-      "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 33CL San Miguel Light Can 24X33Cl 105.00 - San Miguel Light Can 24X33Cl quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
-      "source_page": "https://online.windmillgt.com/product-category/beers/light-beer/",
-      "extraction": "product_card",
-      "retailer": "Windmill Cellar",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
-      "pack_size": 24,
-      "unit_volume_ml": 330,
-      "page_name": "San Miguel Light Can 24X33Cl",
-      "brand": "San",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
       "name": "Sanmiguel Pale Pilsen Can 33Cl",
       "url": "https://online.windmillgt.com/product/san-miguel-pale-pilsen-beer-33cl-can-abu-dhabi/",
       "price_aed": "24",
@@ -2487,16 +2452,19 @@
       "url": "https://online.windmillgt.com/product/singha-lager-beer-49cl-cans/",
       "price_aed": "12",
       "packaging_evidence": "Case / 12 x 49CL Singha Lager Beer 12X49Cl Cans 80.00 - Singha Lager Beer 12X49Cl Cans quantity + Add to cart Buy Now",
-      "availability": null,
+      "availability": "availability_uncertain",
       "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": null,
-      "price_status": "page_error",
-      "price_source": null,
-      "pack_size": null,
-      "unit_volume_ml": null,
-      "product_page_error": "SSLError: HTTPSConnectionPool(host='online.windmillgt.com', port=443): Max retries exceeded with url: /product/singha-lager-beer-49cl-cans/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "page_price_aed": 80.0,
+      "price_status": "extracted",
+      "price_source": "selector:p.price .amount",
+      "pack_size": 12,
+      "unit_volume_ml": 490,
+      "page_name": "Singha Lager Beer 12X49Cl Cans",
+      "brand": "Singha",
+      "brand_source": "name_guess",
+      "product_page_status": 200
     },
     {
       "name": "Singha Lager Beer Can 33Cl",
@@ -2551,25 +2519,6 @@
       "pack_size": 24,
       "unit_volume_ml": 500,
       "page_name": "Tsingtao Beer Can 24X50Cl",
-      "brand": "Tsingtao",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Tsingtao Strong Beer Can 24X50Cl",
-      "url": "https://online.windmillgt.com/product/tsingtao-strong-beer-can-24x50cl/",
-      "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 50CL Tsingtao Strong Beer Can 24X50Cl 95.00 - Tsingtao Strong Beer Can 24X50Cl quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
-      "source_page": "https://online.windmillgt.com/product-category/beers/strong-beer/",
-      "extraction": "product_card",
-      "retailer": "Windmill Cellar",
-      "page_price_aed": 95.0,
-      "price_status": "extracted",
-      "price_source": "selector:p.price .amount",
-      "pack_size": 24,
-      "unit_volume_ml": 500,
-      "page_name": "Tsingtao Strong Beer Can 24X50Cl",
       "brand": "Tsingtao",
       "brand_source": "name_guess",
       "product_page_status": 200
