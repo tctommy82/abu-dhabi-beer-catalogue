@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:48:45.524061+00:00",
+  "generated_at": "2026-12-25T02:47:58.325163+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -109,7 +109,7 @@
         "https://highspiritsuae.com/beer-collection.html"
       ],
       "pages_checked": 10,
-      "products_discovered": 47,
+      "products_discovered": 52,
       "page_results": [
         {
           "url": "https://highspiritsuae.com/beers.html",
@@ -129,14 +129,14 @@
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 15,
+          "products_discovered": 16,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=4",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 2,
+          "products_discovered": 5,
           "error": null
         },
         {
@@ -231,13 +231,13 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 10,
+      "products_discovered": 9,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -291,14 +291,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 13,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -312,14 +312,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 13,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -368,14 +368,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match | Spinneys AUH",
-          "products_discovered": 13,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 2 | Spinneys AUH",
-          "products_discovered": 9,
+          "products_discovered": 10,
           "error": null
         },
         {
@@ -489,8 +489,8 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 111,
-    "prices_extracted": 103,
+    "pages_attempted": 115,
+    "prices_extracted": 106,
     "pages_with_errors": 0
   },
   "products": [
@@ -533,25 +533,6 @@
       "product_page_status": 200
     },
     {
-      "name": "Budweiser American Lager Can (330ml)",
-      "url": "https://citydrinks.com/p/budweiser-american-lager-can---330ml-7532",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 7.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": null,
-      "unit_volume_ml": 330,
-      "page_name": "Budweiser American Lager Can (330ml)",
-      "brand": "Budweiser",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
       "name": "Cheetah Extra Strong 8% Beer Can",
       "url": "https://citydrinks.com/p/cheetah-extra-strong-8-500ml-can-7805",
       "price_aed": null,
@@ -567,6 +548,25 @@
       "unit_volume_ml": 500,
       "page_name": "Cheetah Extra Strong 8% Beer Can",
       "brand": "A&B Vietnam Investment JSC",
+      "brand_source": "product_metadata",
+      "product_page_status": 200
+    },
+    {
+      "name": "Heineken Beer 330 ml Can",
+      "url": "https://citydrinks.com/p/heineken-33cl-4-pack-2953",
+      "price_aed": null,
+      "packaging_evidence": "",
+      "availability": "availability_uncertain",
+      "source_page": "https://citydrinks.com/c/beer-18",
+      "extraction": "product_link",
+      "retailer": "CityDrinks",
+      "page_price_aed": 7.5,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": 4,
+      "unit_volume_ml": 330,
+      "page_name": "Heineken Beer 330 ml Can",
+      "brand": "Heineken",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -662,25 +662,6 @@
       "unit_volume_ml": null,
       "page_name": "Prime Time Pear Fruit Lager Can",
       "brand": "The Innovative Brewing Company Ltd",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
-      "name": "TAG Premium Strong Beer Can",
-      "url": "https://citydrinks.com/p/tag-premium-strong-beer-can-7077",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 6.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": null,
-      "unit_volume_ml": null,
-      "page_name": "TAG Premium Strong Beer Can",
-      "brand": "Khemani Group",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -880,7 +861,7 @@
       "price_aed": "47.3",
       "packaging_evidence": "Budweiser Out of Stock Budweiser Can 47.3cl Special Price 185.00 Regular Price 235.00 Incl. All Taxes & VAT 473ml Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "source_page": "https://highspiritsuae.com/beers.html?p=4",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 115.0,
@@ -1255,6 +1236,25 @@
       "product_page_status": 200
     },
     {
+      "name": "Red Rose 12% Extra Strong Beer Can 50cl",
+      "url": "https://highspiritsuae.com/red-rose-12-extra-strong-beer-can-50cl-31151-4124.html",
+      "price_aed": "12",
+      "packaging_evidence": "Red Rose In Stock Red Rose 12% Extra Strong Beer Can 50cl 129.00 Incl. All Taxes & VAT − 1 + Add to Cart",
+      "availability": "out_of_stock",
+      "source_page": "https://highspiritsuae.com/beers.html",
+      "extraction": "product_card",
+      "retailer": "High Spirits",
+      "page_price_aed": 129.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
+      "pack_size": null,
+      "unit_volume_ml": 500,
+      "page_name": "Red Rose 12% Extra Strong Beer Can 50cl",
+      "brand": "Red",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
       "name": "Red Rose 16% Extra Strong Beer Can 50cl",
       "url": "https://highspiritsuae.com/red-rose-16-extra-strong-beer-can-50cl-31152-4125.html",
       "price_aed": "16",
@@ -1289,6 +1289,82 @@
       "unit_volume_ml": 500,
       "page_name": "Red Rose 8% Strong Beer Can 50cl",
       "brand": "Red",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Rye River Big Bangin IPA Can 33cl",
+      "url": "https://highspiritsuae.com/rye-river-big-bangin-ipa-can-33cl-33139-4176.html",
+      "price_aed": "33",
+      "packaging_evidence": "Rye River In Stock Rye River Big Bangin IPA Can 33cl Special Price 99.00 Regular Price 115.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "availability": "out_of_stock",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "extraction": "product_card",
+      "retailer": "High Spirits",
+      "page_price_aed": 99.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
+      "pack_size": null,
+      "unit_volume_ml": 330,
+      "page_name": "Rye River Big Bangin IPA Can 33cl",
+      "brand": "Rye",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Rye River Coastal IPA Can 33cl",
+      "url": "https://highspiritsuae.com/rye-river-coastal-ipa-can-33cl-33140-4177.html",
+      "price_aed": "33",
+      "packaging_evidence": "Rye River In Stock Rye River Coastal IPA Can 33cl Special Price 99.00 Regular Price 115.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "availability": "out_of_stock",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "extraction": "product_card",
+      "retailer": "High Spirits",
+      "page_price_aed": 99.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
+      "pack_size": null,
+      "unit_volume_ml": 330,
+      "page_name": "Rye River Coastal IPA Can 33cl",
+      "brand": "Rye",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Rye River Hopdrops Citra Extra Pale Can 33cl",
+      "url": "https://highspiritsuae.com/rye-river-hopdrops-citra-extra-pale-can-33cl-33141-4178.html",
+      "price_aed": "33",
+      "packaging_evidence": "Rye River In Stock Rye River Hopdrops Citra Extra Pale Can 33cl Special Price 99.00 Regular Price 115.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "availability": "out_of_stock",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "extraction": "product_card",
+      "retailer": "High Spirits",
+      "page_price_aed": 99.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
+      "pack_size": null,
+      "unit_volume_ml": 330,
+      "page_name": "Rye River Hopdrops Citra Extra Pale Can 33cl",
+      "brand": "Rye",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Rye River Lil Twist Grapefruit Can 33cl",
+      "url": "https://highspiritsuae.com/rye-river-lil-twist-grapefruit-can-33cl-33142-4179.html",
+      "price_aed": "33",
+      "packaging_evidence": "Rye River In Stock Rye River Lil Twist Grapefruit Can 33cl Special Price 99.00 Regular Price 115.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "availability": "out_of_stock",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "extraction": "product_card",
+      "retailer": "High Spirits",
+      "page_price_aed": 99.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
+      "pack_size": null,
+      "unit_volume_ml": 330,
+      "page_name": "Rye River Lil Twist Grapefruit Can 33cl",
+      "brand": "Rye",
       "brand_source": "name_guess",
       "product_page_status": 200
     },
@@ -1491,7 +1567,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 6.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1729,8 +1805,8 @@
       "url": "https://www.spinneysauh.com/product/birra-moretti-can-24-x-33cl-34835",
       "packaging_evidence": "",
       "price_aed": "150.00",
-      "availability": "out_of_stock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
+      "availability": "https://schema.org/InStock",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 150.0,
@@ -1749,7 +1825,7 @@
       "packaging_evidence": "",
       "price_aed": "90.00",
       "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 90.0,
@@ -1863,7 +1939,7 @@
       "packaging_evidence": "",
       "price_aed": "94.00",
       "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 94.0,
@@ -2185,8 +2261,8 @@
       "url": "https://www.spinneysauh.com/product/tiger-can-24-x-33cl-0254",
       "packaging_evidence": "",
       "price_aed": "140.00",
-      "availability": "out_of_stock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
+      "availability": "https://schema.org/InStock",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 140.0,
@@ -2398,9 +2474,9 @@
       "source_page": "https://online.windmillgt.com/product-category/beers/strong-beer/",
       "extraction": "product_card",
       "retailer": "Windmill Cellar",
-      "page_price_aed": 95.0,
-      "price_status": "extracted",
-      "price_source": "selector:.price ins .woocommerce-Price-amount",
+      "page_price_aed": null,
+      "price_status": "not_found",
+      "price_source": null,
       "pack_size": 24,
       "unit_volume_ml": 500,
       "page_name": "Red Horse Beer 24X50Cl Cans",
