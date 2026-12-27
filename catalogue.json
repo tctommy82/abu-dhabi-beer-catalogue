@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:44:00.418571+00:00",
+  "generated_at": "2026-12-27T02:45:55.169934+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -115,7 +115,7 @@
           "url": "https://highspiritsuae.com/beers.html",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 19,
+          "products_discovered": 18,
           "error": null
         },
         {
@@ -129,7 +129,7 @@
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 15,
+          "products_discovered": 14,
           "error": null
         },
         {
@@ -143,21 +143,21 @@
           "url": "https://highspiritsuae.com/beers.html?p=5",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 4,
+          "products_discovered": 5,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=6",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 2,
+          "products_discovered": 1,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beer-collection.html",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 16,
+          "products_discovered": 15,
           "error": null
         },
         {
@@ -171,7 +171,7 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=3",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
@@ -192,13 +192,13 @@
         "https://online.windmillgt.com/product-category/beers/strong-beer/"
       ],
       "pages_checked": 4,
-      "products_discovered": 29,
+      "products_discovered": 28,
       "page_results": [
         {
           "url": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
           "status": 200,
           "title": "LAGER/PILSNER Archives | Windmill Cellar",
-          "products_discovered": 16,
+          "products_discovered": 15,
           "error": null
         },
         {
@@ -231,20 +231,20 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 9,
+      "products_discovered": 7,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 8,
+          "products_discovered": 6,
           "error": null
         },
         {
           "url": "https://citydrinks.com/c/beers-1913",
           "status": 200,
           "title": "CityDrinks",
-          "products_discovered": 3,
+          "products_discovered": 2,
           "error": null
         }
       ]
@@ -291,14 +291,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 11,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 12,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -312,14 +312,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi | Spinneys AUH",
-          "products_discovered": 11,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 12,
+          "products_discovered": 11,
           "error": null
         },
         {
@@ -368,14 +368,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match | Spinneys AUH",
-          "products_discovered": 12,
+          "products_discovered": 13,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 2 | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
@@ -489,11 +489,30 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 123,
-    "prices_extracted": 113,
+    "pages_attempted": 120,
+    "prices_extracted": 110,
     "pages_with_errors": 0
   },
   "products": [
+    {
+      "name": "Amstel Beer Can (500ml)",
+      "url": "https://citydrinks.com/p/amstel-beer-can-500ml-6-pack-5760",
+      "price_aed": null,
+      "packaging_evidence": "",
+      "availability": "availability_uncertain",
+      "source_page": "https://citydrinks.com/c/beer-18",
+      "extraction": "product_link",
+      "retailer": "CityDrinks",
+      "page_price_aed": 8.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": 6,
+      "unit_volume_ml": 500,
+      "page_name": "Amstel Beer Can (500ml)",
+      "brand": "Amstel Bier",
+      "brand_source": "product_metadata",
+      "product_page_status": 200
+    },
     {
       "name": "Beck's German Pilsner Can (330ml)",
       "url": "https://citydrinks.com/p/beck-s-german-pilsner-can-330ml-8073",
@@ -514,44 +533,6 @@
       "product_page_status": 200
     },
     {
-      "name": "Budweiser American Lager Can",
-      "url": "https://citydrinks.com/p/budweiser-can-6-pack-890",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 8.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": 6,
-      "unit_volume_ml": null,
-      "page_name": "Budweiser American Lager Can",
-      "brand": "Budweiser",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
-      "name": "Cheetah Extra Strong 8% Beer Can",
-      "url": "https://citydrinks.com/p/cheetah-extra-strong-8-500ml-can-7805",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 5.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": null,
-      "unit_volume_ml": 500,
-      "page_name": "Cheetah Extra Strong 8% Beer Can",
-      "brand": "A&B Vietnam Investment JSC",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
       "name": "Heineken Beer 330 ml Can",
       "url": "https://citydrinks.com/p/heineken-33cl-4-pack-2953",
       "price_aed": null,
@@ -567,25 +548,6 @@
       "unit_volume_ml": 330,
       "page_name": "Heineken Beer 330 ml Can",
       "brand": "Heineken",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
-    {
-      "name": "Lion Strong 8.8% Beer Can",
-      "url": "https://citydrinks.com/p/lion-extra-strong-8-8-beer-500ml-can-8034",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beers-1913",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 6.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": null,
-      "unit_volume_ml": 500,
-      "page_name": "Lion Strong 8.8% Beer Can",
-      "brand": "Lion Brewery Ceylon",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -647,21 +609,21 @@
       "product_page_status": 200
     },
     {
-      "name": "TAG Premium Strong Beer Can",
-      "url": "https://citydrinks.com/p/tag-premium-strong-beer-can-7077",
+      "name": "Thunderbolt 8% Strong Beer Can",
+      "url": "https://citydrinks.com/p/thunderbolt-can-7080",
       "price_aed": null,
       "packaging_evidence": "",
       "availability": "availability_uncertain",
       "source_page": "https://citydrinks.com/c/beer-18",
       "extraction": "product_link",
       "retailer": "CityDrinks",
-      "page_price_aed": 6.0,
+      "page_price_aed": 7.0,
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
       "unit_volume_ml": null,
-      "page_name": "TAG Premium Strong Beer Can",
-      "brand": "Khemani Group",
+      "page_name": "Thunderbolt 8% Strong Beer Can",
+      "brand": "Inbrew Beverages",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -821,14 +783,14 @@
       "name": "Budweiser Budvar Czech Lager Beer Can 50cl",
       "url": "https://highspiritsuae.com/budweiser-budvar-czech-lager-beer-can-50cl1.html",
       "price_aed": "50",
-      "packaging_evidence": "Budejovicky Budvar Out of Stock Budweiser Budvar Czech Lager Beer Can 50cl Special Price 145.00 Regular Price 185.00 Incl. All Taxes & VAT Add to Cart",
+      "packaging_evidence": "Budejovicky Budvar In Stock Budweiser Budvar Czech Lager Beer Can 50cl Special Price 145.00 Regular Price 185.00 Incl. All Taxes & VAT − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=4",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
+      "page_price_aed": 145.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
       "unit_volume_ml": 500,
       "page_name": "Budweiser Budvar Czech Lager Beer Can 50cl",
@@ -1146,7 +1108,7 @@
       "price_aed": "44",
       "packaging_evidence": "Oharas In Stock Oharas Irish Red Nitro Beer Can 44cl Special Price 249.00 Regular Price 299.00 Incl. All Taxes & VAT − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
+      "source_page": "https://highspiritsuae.com/beers.html?p=2",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 249.0,
@@ -1201,14 +1163,14 @@
       "name": "Oharas West Coast IPA Beer Can 33cl",
       "url": "https://highspiritsuae.com/oharas-west-coast-ipa-beer-can-33cl.html",
       "price_aed": "33",
-      "packaging_evidence": "Oharas In Stock Oharas West Coast IPA Beer Can 33cl Special Price 199.00 Regular Price 249.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "packaging_evidence": "Oharas Out of Stock Oharas West Coast IPA Beer Can 33cl Special Price 199.00 Regular Price 249.00 Incl. All Taxes & VAT 330ml Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=4",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 12.0,
-      "price_status": "extracted",
-      "price_source": "selector:[itemprop=\"price\"]",
+      "page_price_aed": null,
+      "price_status": "not_found",
+      "price_source": null,
       "pack_size": null,
       "unit_volume_ml": 330,
       "page_name": "Oharas West Coast IPA Beer Can 33cl",
@@ -1301,7 +1263,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 10.0,
+      "page_price_aed": 99.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1466,8 +1428,8 @@
     {
       "name": "Snowy Weizen Beer Can 49cl",
       "url": "https://highspiritsuae.com/snowy-weizen-beer-can-49cl-33134-4171.html",
-      "price_aed": "5",
-      "packaging_evidence": "HIGH 5 Snowy Weizen Out of Stock Snowy Weizen Beer Can 49cl Special Price 65.00 Regular Price 70.00 59.00 High 5 Incl. All Taxes & VAT Add to Cart",
+      "price_aed": "49",
+      "packaging_evidence": "NYE SALE Snowy Weizen Out of Stock Snowy Weizen Beer Can 49cl Special Price 65.00 Regular Price 70.00 59.00 High 5 Incl. All Taxes & VAT Add to Cart",
       "availability": "out_of_stock",
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
@@ -2746,25 +2708,6 @@
       "pack_size": 12,
       "unit_volume_ml": 330,
       "page_name": "Singha Lager Beer 12X33Cl Can (Hc)",
-      "brand": "Singha",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
-      "name": "Singha Lager Beer 12X49Cl Cans",
-      "url": "https://online.windmillgt.com/product/singha-lager-beer-49cl-cans/",
-      "price_aed": "12",
-      "packaging_evidence": "Case / 12 x 49CL Singha Lager Beer 12X49Cl Cans 80.00 - Singha Lager Beer 12X49Cl Cans quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
-      "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
-      "extraction": "product_card",
-      "retailer": "Windmill Cellar",
-      "page_price_aed": 80.0,
-      "price_status": "extracted",
-      "price_source": "selector:p.price .amount",
-      "pack_size": 12,
-      "unit_volume_ml": 490,
-      "page_name": "Singha Lager Beer 12X49Cl Cans",
       "brand": "Singha",
       "brand_source": "name_guess",
       "product_page_status": 200
