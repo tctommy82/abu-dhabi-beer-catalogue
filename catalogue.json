@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:45:55.169934+00:00",
+  "generated_at": "2026-12-28T02:50:31.343144+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -115,7 +115,7 @@
           "url": "https://highspiritsuae.com/beers.html",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 18,
+          "products_discovered": 19,
           "error": null
         },
         {
@@ -164,7 +164,7 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=2",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 7,
+          "products_discovered": 8,
           "error": null
         },
         {
@@ -298,14 +298,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 11,
+          "products_discovered": 10,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=3",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 3 | Spinneys AUH",
-          "products_discovered": 5,
+          "products_discovered": 6,
           "error": null
         },
         {
@@ -319,14 +319,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 11,
+          "products_discovered": 10,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=3",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 3 | Spinneys AUH",
-          "products_discovered": 5,
+          "products_discovered": 6,
           "error": null
         },
         {
@@ -368,21 +368,21 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match | Spinneys AUH",
-          "products_discovered": 13,
+          "products_discovered": 11,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 2 | Spinneys AUH",
-          "products_discovered": 9,
+          "products_discovered": 10,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=3",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 3 | Spinneys AUH",
-          "products_discovered": 3,
+          "products_discovered": 4,
           "error": null
         },
         {
@@ -674,7 +674,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=6",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 189.0,
+      "page_price_aed": 115.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -725,8 +725,8 @@
     {
       "name": "Bitburger Can 33cl",
       "url": "https://highspiritsuae.com/bitburger-can-33cl-31032-4113.html",
-      "price_aed": "5",
-      "packaging_evidence": "HIGH 5 Bitburger In Stock Bitburger Can 33cl Special Price 125.00 Regular Price 165.00 119.00 High 5 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "price_aed": "33",
+      "packaging_evidence": "NYE SALE Bitburger In Stock Bitburger Can 33cl Special Price 125.00 Regular Price 165.00 119.00 High 5 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
       "availability": "out_of_stock",
       "source_page": "https://highspiritsuae.com/beer-collection.html",
       "extraction": "product_card",
@@ -785,7 +785,7 @@
       "price_aed": "50",
       "packaging_evidence": "Budejovicky Budvar In Stock Budweiser Budvar Czech Lager Beer Can 50cl Special Price 145.00 Regular Price 185.00 Incl. All Taxes & VAT − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 145.0,
@@ -858,8 +858,8 @@
     {
       "name": "Carlsberg Can 50cl",
       "url": "https://highspiritsuae.com/carlsberg-can-50cl.html",
-      "price_aed": "5",
-      "packaging_evidence": "HIGH 5 Carlsberg In Stock Carlsberg Can 50cl Special Price 125.00 Regular Price 155.00 119.00 High 5 Incl. All Taxes & VAT 500ml 5%% − 1 + Add to Cart",
+      "price_aed": "50",
+      "packaging_evidence": "NYE SALE Carlsberg In Stock Carlsberg Can 50cl Special Price 125.00 Regular Price 155.00 119.00 High 5 Incl. All Taxes & VAT 500ml 5%% − 1 + Add to Cart",
       "availability": "out_of_stock",
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
       "extraction": "product_card",
@@ -1108,7 +1108,7 @@
       "price_aed": "44",
       "packaging_evidence": "Oharas In Stock Oharas Irish Red Nitro Beer Can 44cl Special Price 249.00 Regular Price 299.00 Incl. All Taxes & VAT − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=2",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 249.0,
@@ -1333,8 +1333,8 @@
     {
       "name": "San Miguel Light Can 33cl",
       "url": "https://highspiritsuae.com/san-miguel-light-can-33cl-31122-4119.html",
-      "price_aed": "5",
-      "packaging_evidence": "HIGH 5 San Miguel In Stock San Miguel Light Can 33cl Special Price 99.00 Regular Price 135.00 99.00 High 5 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "price_aed": "33",
+      "packaging_evidence": "NYE SALE San Miguel In Stock San Miguel Light Can 33cl Special Price 99.00 Regular Price 135.00 99.00 High 5 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
       "availability": "out_of_stock",
       "source_page": "https://highspiritsuae.com/beer-collection.html",
       "extraction": "product_card",
@@ -1580,8 +1580,8 @@
     {
       "name": "Warsteiner Premium Can 33cl",
       "url": "https://highspiritsuae.com/warsteiner-premium-can-33cl-31148-4122.html",
-      "price_aed": "5",
-      "packaging_evidence": "HIGH 5 Warsteiner In Stock Warsteiner Premium Can 33cl Special Price 135.00 Regular Price 165.00 129.00 High 5 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
+      "price_aed": "33",
+      "packaging_evidence": "NYE SALE Warsteiner In Stock Warsteiner Premium Can 33cl Special Price 135.00 Regular Price 165.00 129.00 High 5 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
       "availability": "out_of_stock",
       "source_page": "https://highspiritsuae.com/beer-collection.html",
       "extraction": "product_card",
@@ -1767,8 +1767,8 @@
       "url": "https://www.spinneysauh.com/product/birra-moretti-can-24-x-33cl-34835",
       "packaging_evidence": "",
       "price_aed": "150.00",
-      "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+      "availability": "out_of_stock",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 150.0,
@@ -2014,7 +2014,7 @@
       "url": "https://www.spinneysauh.com/product/heineken-can-f1-limited-edition-24-x-33cl-0248",
       "packaging_evidence": "",
       "price_aed": "150.00",
-      "availability": "https://schema.org/InStock",
+      "availability": "out_of_stock",
       "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/top-brands/heineken",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
