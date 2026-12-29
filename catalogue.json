@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:50:31.343144+00:00",
+  "generated_at": "2026-12-29T04:01:24.278297+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -115,7 +115,7 @@
           "url": "https://highspiritsuae.com/beers.html",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 19,
+          "products_discovered": 18,
           "error": null
         },
         {
@@ -129,14 +129,14 @@
           "url": "https://highspiritsuae.com/beers.html?p=3",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 14,
+          "products_discovered": 16,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=4",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 6,
+          "products_discovered": 5,
           "error": null
         },
         {
@@ -164,21 +164,21 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=2",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 8,
+          "products_discovered": 7,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beer-collection.html?p=3",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 9,
+          "products_discovered": 11,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beer-collection.html?p=4",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 4,
+          "products_discovered": 3,
           "error": null
         }
       ]
@@ -231,13 +231,13 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 7,
+      "products_discovered": 6,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 6,
+          "products_discovered": 5,
           "error": null
         },
         {
@@ -489,30 +489,11 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 120,
+    "pages_attempted": 119,
     "prices_extracted": 110,
     "pages_with_errors": 0
   },
   "products": [
-    {
-      "name": "Amstel Beer Can (500ml)",
-      "url": "https://citydrinks.com/p/amstel-beer-can-500ml-6-pack-5760",
-      "price_aed": null,
-      "packaging_evidence": "",
-      "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beer-18",
-      "extraction": "product_link",
-      "retailer": "CityDrinks",
-      "page_price_aed": 8.0,
-      "price_status": "extracted",
-      "price_source": "jsonld_offer",
-      "pack_size": 6,
-      "unit_volume_ml": 500,
-      "page_name": "Amstel Beer Can (500ml)",
-      "brand": "Amstel Bier",
-      "brand_source": "product_metadata",
-      "product_page_status": 200
-    },
     {
       "name": "Beck's German Pilsner Can (330ml)",
       "url": "https://citydrinks.com/p/beck-s-german-pilsner-can-330ml-8073",
@@ -764,14 +745,14 @@
       "name": "Budejovicky Budvar Czech Lager Beer Can 33cl",
       "url": "https://highspiritsuae.com/budejovicky-budvar-czech-lager-beer-can-33cl-31019-4109.html",
       "price_aed": "33",
-      "packaging_evidence": "Budejovicky Budvar Out of Stock Budejovicky Budvar Czech Lager Beer Can 33cl Special Price 99.00 Regular Price 145.00 Incl. All Taxes & VAT 330ml Add to Cart",
+      "packaging_evidence": "Budejovicky Budvar In Stock Budejovicky Budvar Czech Lager Beer Can 33cl Special Price 99.00 Regular Price 145.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=4",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
+      "page_price_aed": 99.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
       "unit_volume_ml": 330,
       "page_name": "Budejovicky Budvar Czech Lager Beer Can 33cl",
@@ -1108,7 +1089,7 @@
       "price_aed": "44",
       "packaging_evidence": "Oharas In Stock Oharas Irish Red Nitro Beer Can 44cl Special Price 249.00 Regular Price 299.00 Incl. All Taxes & VAT − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 249.0,
@@ -1282,7 +1263,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 99.0,
+      "page_price_aed": 10.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1301,7 +1282,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 99.0,
+      "page_price_aed": 10.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1320,7 +1301,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 99.0,
+      "page_price_aed": 10.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
