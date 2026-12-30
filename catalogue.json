@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:01:24.278297+00:00",
+  "generated_at": "2026-12-30T02:48:51.035128+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -122,7 +122,7 @@
           "url": "https://highspiritsuae.com/beers.html?p=2",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 7,
+          "products_discovered": 6,
           "error": null
         },
         {
@@ -136,7 +136,7 @@
           "url": "https://highspiritsuae.com/beers.html?p=4",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 5,
+          "products_discovered": 6,
           "error": null
         },
         {
@@ -171,7 +171,7 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=3",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 11,
+          "products_discovered": 12,
           "error": null
         },
         {
@@ -237,14 +237,14 @@
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 5,
+          "products_discovered": 6,
           "error": null
         },
         {
           "url": "https://citydrinks.com/c/beers-1913",
           "status": 200,
           "title": "CityDrinks",
-          "products_discovered": 2,
+          "products_discovered": 1,
           "error": null
         }
       ]
@@ -368,14 +368,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match | Spinneys AUH",
-          "products_discovered": 11,
+          "products_discovered": 12,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 2 | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
@@ -571,21 +571,21 @@
       "product_page_status": 200
     },
     {
-      "name": "Prime Time Pear Fruit Lager Can",
-      "url": "https://citydrinks.com/p/prime-time-pear-lager-can-7148",
+      "name": "Pantha Premium Strong Beer Can",
+      "url": "https://citydrinks.com/p/pantha-8-strong-500ml-can-7806",
       "price_aed": null,
       "packaging_evidence": "",
       "availability": "availability_uncertain",
-      "source_page": "https://citydrinks.com/c/beers-1913",
+      "source_page": "https://citydrinks.com/c/beer-18",
       "extraction": "product_link",
       "retailer": "CityDrinks",
-      "page_price_aed": 20.0,
+      "page_price_aed": 7.0,
       "price_status": "extracted",
       "price_source": "jsonld_offer",
       "pack_size": null,
-      "unit_volume_ml": null,
-      "page_name": "Prime Time Pear Fruit Lager Can",
-      "brand": "The Innovative Brewing Company Ltd",
+      "unit_volume_ml": 500,
+      "page_name": "Pantha Premium Strong Beer Can",
+      "brand": "Pantha",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -655,7 +655,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=6",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 189.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1108,7 +1108,7 @@
       "price_aed": "44",
       "packaging_evidence": "Oharas In Stock Oharas Nitro Stout Beer Can 44cl Special Price 249.00 Regular Price 299.00 Incl. All Taxes & VAT − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=2",
+      "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
       "page_price_aed": 249.0,
@@ -1244,7 +1244,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 99.0,
+      "page_price_aed": 10.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1301,7 +1301,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 10.0,
+      "page_price_aed": 99.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1472,7 +1472,7 @@
       "source_page": "https://highspiritsuae.com/beer-collection.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 115.0,
+      "page_price_aed": 165.0,
       "price_status": "extracted",
       "price_source": "selector:[data-price-amount]",
       "pack_size": null,
@@ -1768,7 +1768,7 @@
       "packaging_evidence": "",
       "price_aed": "90.00",
       "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 90.0,
@@ -2238,25 +2238,6 @@
       "product_page_status": 200
     },
     {
-      "name": "Budweiser Beer Can 35.5Cl",
-      "url": "https://online.windmillgt.com/product/budweiser-premium-lager-beer-can-35-5cl-abu-dhabi/",
-      "price_aed": "24",
-      "packaging_evidence": "Case / 24 x 35.5CL Budweiser Beer Can 35.5Cl 135.00 - Budweiser Beer Can 35.5Cl quantity + Add to cart Buy Now",
-      "availability": "availability_uncertain",
-      "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
-      "extraction": "product_card",
-      "retailer": "Windmill Cellar",
-      "page_price_aed": 135.0,
-      "price_status": "extracted",
-      "price_source": "selector:p.price .amount",
-      "pack_size": null,
-      "unit_volume_ml": 355,
-      "page_name": "Budweiser Beer Can 35.5Cl",
-      "brand": "Budweiser",
-      "brand_source": "name_guess",
-      "product_page_status": 200
-    },
-    {
       "name": "Carlsberg Beer Can 50Cl",
       "url": "https://online.windmillgt.com/product/carlsberg-beer-50cl-can/",
       "price_aed": "24",
@@ -2690,6 +2671,25 @@
       "unit_volume_ml": 330,
       "page_name": "Singha Lager Beer 12X33Cl Can (Hc)",
       "brand": "Singha",
+      "brand_source": "name_guess",
+      "product_page_status": 200
+    },
+    {
+      "name": "Stella Artois Can 33Cl",
+      "url": "https://online.windmillgt.com/product/stella-artois-premium-belgian-lager-33cl-can-abu-dhabi/",
+      "price_aed": "24",
+      "packaging_evidence": "Case / 24 x 33CL Stella Artois Can 33Cl 167.00 - Stella Artois Can 33Cl quantity + Add to cart Buy Now",
+      "availability": "availability_uncertain",
+      "source_page": "https://online.windmillgt.com/product-category/beers/lager-pilsner/",
+      "extraction": "product_card",
+      "retailer": "Windmill Cellar",
+      "page_price_aed": 167.0,
+      "price_status": "extracted",
+      "price_source": "selector:p.price .amount",
+      "pack_size": null,
+      "unit_volume_ml": 330,
+      "page_name": "Stella Artois Can 33Cl",
+      "brand": "Stella",
       "brand_source": "name_guess",
       "product_page_status": 200
     },
