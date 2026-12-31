@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:48:51.035128+00:00",
+  "generated_at": "2026-12-31T02:49:11.286634+00:00",
   "destination": "Al Reem Island, Abu Dhabi, UAE",
   "retailer_delivery": [
     {
@@ -136,14 +136,14 @@
           "url": "https://highspiritsuae.com/beers.html?p=4",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 6,
+          "products_discovered": 7,
           "error": null
         },
         {
           "url": "https://highspiritsuae.com/beers.html?p=5",
           "status": 200,
           "title": "Buy Beer & Cider Online in Abu Dhabi | High Spirits",
-          "products_discovered": 5,
+          "products_discovered": 4,
           "error": null
         },
         {
@@ -164,7 +164,7 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=2",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 7,
+          "products_discovered": 6,
           "error": null
         },
         {
@@ -178,7 +178,7 @@
           "url": "https://highspiritsuae.com/beer-collection.html?p=4",
           "status": 200,
           "title": "Beer Collection | Lagers, Ales & Craft Beers | High Spirits",
-          "products_discovered": 3,
+          "products_discovered": 2,
           "error": null
         }
       ]
@@ -231,13 +231,13 @@
         "https://citydrinks.com/c/beers-1913"
       ],
       "pages_checked": 2,
-      "products_discovered": 6,
+      "products_discovered": 7,
       "page_results": [
         {
           "url": "https://citydrinks.com/c/beer-18",
           "status": 200,
           "title": "Best Beer Delivery Dubai & Abu Dhabi | Fast Online Shop - CityDrinks",
-          "products_discovered": 6,
+          "products_discovered": 7,
           "error": null
         },
         {
@@ -298,14 +298,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=3",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 3 | Spinneys AUH",
-          "products_discovered": 6,
+          "products_discovered": 7,
           "error": null
         },
         {
@@ -319,28 +319,28 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=2",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 2 | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer?page=3",
           "status": 200,
           "title": "Shop the Best Beers in Abu Dhabi - Page 3 | Spinneys AUH",
-          "products_discovered": 6,
+          "products_discovered": 7,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type/lager",
           "status": 200,
           "title": "Crisp & Refreshing Lager | 2 Hour Delivery | Spinneys AUH",
-          "products_discovered": 10,
+          "products_discovered": 9,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type/lager?page=2",
           "status": 200,
           "title": "Crisp & Refreshing Lager | 2 Hour Delivery - Page 2 | Spinneys AUH",
-          "products_discovered": 4,
+          "products_discovered": 5,
           "error": null
         },
         {
@@ -375,14 +375,14 @@
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=2",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 2 | Spinneys AUH",
-          "products_discovered": 9,
+          "products_discovered": 8,
           "error": null
         },
         {
           "url": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=3",
           "status": 200,
           "title": "Explore Every Beer Type | Find Your Match - Page 3 | Spinneys AUH",
-          "products_discovered": 4,
+          "products_discovered": 5,
           "error": null
         },
         {
@@ -489,8 +489,8 @@
     }
   ],
   "price_extraction_summary": {
-    "pages_attempted": 119,
-    "prices_extracted": 110,
+    "pages_attempted": 120,
+    "prices_extracted": 112,
     "pages_with_errors": 0
   },
   "products": [
@@ -510,6 +510,25 @@
       "unit_volume_ml": 330,
       "page_name": "Beck's German Pilsner Can (330ml)",
       "brand": "Brauerei Beck",
+      "brand_source": "product_metadata",
+      "product_page_status": 200
+    },
+    {
+      "name": "Budweiser American Lager Can (330ml)",
+      "url": "https://citydrinks.com/p/budweiser-american-lager-can---330ml-7532",
+      "price_aed": null,
+      "packaging_evidence": "",
+      "availability": "availability_uncertain",
+      "source_page": "https://citydrinks.com/c/beer-18",
+      "extraction": "product_link",
+      "retailer": "CityDrinks",
+      "page_price_aed": 7.0,
+      "price_status": "extracted",
+      "price_source": "jsonld_offer",
+      "pack_size": null,
+      "unit_volume_ml": 330,
+      "page_name": "Budweiser American Lager Can (330ml)",
+      "brand": "Budweiser",
       "brand_source": "product_metadata",
       "product_page_status": 200
     },
@@ -785,10 +804,10 @@
       "price_aed": "35.5",
       "packaging_evidence": "Budweiser In Stock Budweiser Can 35.5cl Special Price 149.00 Regular Price 175.00 Incl. All Taxes & VAT 355ml − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beers.html?p=3",
+      "source_page": "https://highspiritsuae.com/beers.html?p=4",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 149.0,
+      "page_price_aed": 8.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1144,14 +1163,14 @@
       "name": "Oharas West Coast IPA Beer Can 33cl",
       "url": "https://highspiritsuae.com/oharas-west-coast-ipa-beer-can-33cl.html",
       "price_aed": "33",
-      "packaging_evidence": "Oharas Out of Stock Oharas West Coast IPA Beer Can 33cl Special Price 199.00 Regular Price 249.00 Incl. All Taxes & VAT 330ml Add to Cart",
+      "packaging_evidence": "Oharas In Stock Oharas West Coast IPA Beer Can 33cl Special Price 199.00 Regular Price 249.00 Incl. All Taxes & VAT 330ml − 1 + Add to Cart",
       "availability": "out_of_stock",
-      "source_page": "https://highspiritsuae.com/beer-collection.html?p=4",
+      "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": null,
-      "price_status": "not_found",
-      "price_source": null,
+      "page_price_aed": 12.0,
+      "price_status": "extracted",
+      "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
       "unit_volume_ml": 330,
       "page_name": "Oharas West Coast IPA Beer Can 33cl",
@@ -1301,7 +1320,7 @@
       "source_page": "https://highspiritsuae.com/beers.html?p=3",
       "extraction": "product_card",
       "retailer": "High Spirits",
-      "page_price_aed": 99.0,
+      "page_price_aed": 10.0,
       "price_status": "extracted",
       "price_source": "selector:[itemprop=\"price\"]",
       "pack_size": null,
@@ -1786,8 +1805,8 @@
       "url": "https://www.spinneysauh.com/product/budweiser-can-24-x-355cl-0235",
       "packaging_evidence": "",
       "price_aed": "184.00",
-      "availability": "https://schema.org/InStock",
-      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type",
+      "availability": "out_of_stock",
+      "source_page": "https://www.spinneysauh.com/shop/beer-cider/beer/type?page=3",
       "extraction": "jsonld",
       "retailer": "Spinneys Abu Dhabi (Beverage Home Delivery)",
       "page_price_aed": 184.0,
